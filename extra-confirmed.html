@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PICKUP | Extra Pickup Status</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+<body>
+<div data-site-header></div>
+<main class="dash narrow">
+<span class="tag" id="tag">STATUS</span><h1 id="title">Extra pickup</h1><p class="sub" id="msg"></p>
+<section class="card c-green" id="card"><div id="rows"></div>
+<div class="actions"><a class="btn btn-lime" href="dashboard.html">Back to dashboard <span>→</span></a>
+<a class="btn btn-light" id="pay" href="extra-checkout.html" hidden>Go to payment <span>→</span></a>
+<a class="btn btn-light" href="extra-booking.html">Book another <span>→</span></a></div></section></main>
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+<script>var s=PickupStore.get(),x=s.extra;if(!x||!x.date){location.replace("extra-booking.html")}
+var C=window.PICKUP_CONFIG||{},ref=new URLSearchParams(location.search).get("reference");
+function draw(){var M={paid:["PAYMENT CONFIRMED","Extra pickup booked.","Crew assignment and QR verification updates will arrive automatically."],
+ awaiting_payment:["NOT PAID YET","Extra pickup awaiting payment.","Nothing has been charged. Your booking is confirmed only after payment is confirmed."],
+ pending:["CONFIRMING PAYMENT","Checking your payment…","We are waiting for the payment provider to confirm."],
+ failed:["PAYMENT FAILED","Payment did not go through.","Nothing was charged. You can try again."],
+ draft:["BOOKING STARTED","Extra pickup not paid yet.","Continue to payment to finish this booking."]};
+var m=M[x.status]||M.draft;document.getElementById("tag").textContent=m[0];document.getElementById("title").textContent=m[1];document.getElementById("msg").textContent=m[2];
+document.getElementById("pay").hidden=x.status==="paid"||x.status==="pending";
+var rows=document.getElementById("rows");rows.textContent="";
+var dd=new Date(x.date+"T12:00:00"),L=[["Date",PickupUI.fmt(dd,true)],["Window",x.window],["Route",x.route||""],["Estate",x.estate||""],["Total","₦"+Number(x.amount||3500).toLocaleString("en-NG")]];
+if(x.notes)L.push(["Notes",x.notes]);if(x.reference)L.push(["Reference",x.reference]);
+L.forEach(function(p){if(!p[1])return;var r=document.createElement("div");r.className="row";var a=document.createElement("span"),b=document.createElement("b");a.textContent=p[0];b.textContent=p[1];r.appendChild(a);r.appendChild(b);rows.appendChild(r)})}
+if(x&&x.date){draw();
+if(ref&&C.verifyEndpoint){x.status="pending";draw();
+ fetch(C.verifyEndpoint+"?reference="+encodeURIComponent(ref)).then(function(r){return r.json()}).then(function(d){
+  x.status=d.status==="paid"?"paid":d.status==="failed"?"failed":"pending";x.reference=ref;PickupStore.set({extra:x});draw()}).catch(function(){x.status="pending";draw()})}}</script>
+</body>
+</html>

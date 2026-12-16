@@ -1,0 +1,572 @@
+
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--black);
+}
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--white);
+    padding: 6.4px;
+}
+
+.main-container {
+    width: 92%;
+    max-width: 1760px;
+
+    margin: 22.4px auto 0;
+}
+
+.intro {
+    margin-bottom: 32px;
+}
+
+.page-label {
+    display: inline-block;
+
+    background: var(--teal);
+    color: #111;
+
+    padding: 6.4px 16px;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 12.8px;
+}
+
+.intro h1 {
+    font-size: clamp(19px, 3.5vw, 26px);
+    line-height: 1.15;
+
+    font-weight: 800;
+    letter-spacing: -0.7px;
+
+    margin-bottom: 6.4px;
+}
+
+.intro p {
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: #858585;
+}
+
+.stats-grid {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 16px;
+
+    margin-bottom: 30.4px;
+}
+
+.stat-card {
+    min-width: 0;
+    height: 68.8px;
+
+    padding: 9.6px;
+
+    border: 1px solid var(--black);
+    border-radius: 12.8px;
+
+    box-shadow: 4.8px 6.4px 0 var(--black);
+}
+
+.stat-label {
+    display: block;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    color: #777;
+    margin-bottom: 4.8px;
+}
+
+.stat-card h2 {
+    font-size: 17.6px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.scheduled {
+    background: var(--yellow);
+}
+
+.active {
+    background: var(--teal);
+}
+
+.completed {
+    background: var(--lime);
+}
+
+.exceptions {
+    background: var(--lime);
+}
+
+.operations-grid {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 2fr 1.05fr;
+
+    gap: 25.6px;
+
+    margin-bottom: 30.4px;
+
+    align-items: stretch;
+}
+
+.route-card {
+    min-width: 0;
+    min-height: 275.2px;
+
+    padding: 14.4px;
+
+    background: var(--mint);
+
+    border: 1px solid var(--black);
+    border-radius: 12.8px;
+
+    box-shadow: 4.8px 6.4px 0 var(--black);
+}
+
+.route-card h2 {
+    font-size: 17.6px;
+    font-weight: 800;
+
+    margin-bottom: 22.4px;
+}
+
+.route-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 27.2px;
+}
+
+.route-item {
+    width: 100%;
+    min-height: 32px;
+
+    padding: 8px 14.4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.route-item:hover {
+    transform: translateX(4.8px);
+}
+
+.route-teal {
+    background: var(--teal);
+    color: #073e3d;
+}
+
+.route-green {
+    background: var(--green);
+    color: white;
+}
+
+.route-lime {
+    background: var(--lime);
+    color: #333;
+}
+
+.route-arrow {
+    font-size: 12.8px;
+}
+
+.alerts-card {
+    min-width: 0;
+    min-height: 275.2px;
+
+    padding: 14.4px;
+    width: 90%;
+    background: var(--green);
+    color: white;
+
+    border: 1px solid var(--black);
+    border-radius: 12.8px;
+
+    box-shadow: 4.8px 6.4px 0 var(--black);
+}
+
+.alerts-label {
+    display: inline-block;
+
+    background: var(--lime);
+    color: #111;
+
+    padding: 6.4px 12.8px;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 19.2px;
+}
+
+.alert-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 22.4px;
+}
+
+.alert-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.alert-item span {
+    font-size: 12.8px;
+}
+
+.alert-item p {
+    line-height: 1.4;
+}
+
+.jobs-card {
+    width: 90%;
+    min-height: 217.6px;
+
+    padding: 12.8px;
+
+    background: white;
+
+    border: 1px solid var(--black);
+    border-radius: 12.8px;
+
+    box-shadow: 4.8px 6.4px 0 var(--black);
+}
+
+.jobs-card h2 {
+    font-size: 18.2px;
+    font-weight: 800;
+
+    margin-bottom: 12.8px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    text-align: left;
+}
+
+thead th {
+    font-size: 15.6px;
+    font-weight: 700;
+
+    color: #858585;
+
+    padding: 4.8px 6.4px 9.6px;
+}
+
+tbody td {
+    font-size: 16px;
+    font-weight: 600;
+
+    padding: 9.6px 6.4px;
+
+    white-space: nowrap;
+}
+
+th:last-child,
+td:last-child {
+    text-align: center;
+}
+
+.status {
+    display: inline-block;
+
+    min-width: 54.4px;
+
+    padding: 6.4px 11.2px;
+
+    border-radius: 48px;
+
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.on-route {
+    background: var(--teal);
+    color: #073e3d;
+}
+
+.on-track {
+    background: var(--green);
+    color: white;
+}
+
+.action {
+    background: var(--lime);
+    color: #222;
+}
+
+@media (min-width: 700px) {
+
+    .main-container {
+        width: 92%;
+        margin-top: 40px;
+    }
+
+    .page-label {
+        font-size: 12px;
+        padding: 9.6px 20.8px;
+    }
+
+    .intro h1 {
+        font-size: 30px;
+    }
+
+    .intro p {
+        font-size: 14.4px;
+    }
+
+    .stat-card {
+        height: 104px;
+        padding: 16px;
+    }
+
+    .stat-label {
+        font-size: 12px;
+    }
+
+    .stat-card h2 {
+        font-size: 23.4px;
+    }
+
+    .operations-grid {
+        gap: 32px;
+    }
+
+    .route-card,
+    .alerts-card {
+        min-height: 368px;
+        padding: 24px;
+    }
+
+    .route-card h2 {
+        font-size: 22.1px;
+        margin-bottom: 28.8px;
+    }
+
+    .route-list {
+        gap: 32px;
+    }
+
+    .route-item {
+        min-height: 46.4px;
+        font-size: 12px;
+        padding: 11.2px 19.2px;
+    }
+
+    .route-arrow {
+        font-size: 17.6px;
+    }
+
+    .alerts-label {
+        font-size: 12px;
+        padding: 9.6px 17.6px;
+        margin-bottom: 27.2px;
+    }
+
+    .alert-list {
+        gap: 32px;
+    }
+
+    .alert-item {
+        font-size: 12px;
+    }
+
+    .alert-item span {
+        font-size: 17.6px;
+    }
+
+    .jobs-card {
+        min-height: 288px;
+        padding: 19.2px;
+    }
+
+    .jobs-card h2 {
+        font-size: 19.5px;
+    }
+
+    thead th {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    tbody td {
+        font-size: 12px;
+        padding: 14.4px 8px;
+    }
+
+    .status {
+        min-width: 76.8px;
+        font-size: 12px;
+        padding: 8px 12.8px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .main-container {
+        width: 92%;
+        margin-top: 27.2px;
+    }
+
+    .intro h1 {
+        font-size: 21px;
+    }
+
+    .intro p {
+        font-size: 12px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .stat-card {
+        height: 88px;
+        padding: 12.8px;
+    }
+
+    .stat-label {
+        font-size: 12px;
+    }
+
+    .stat-card h2 {
+        font-size: 19.5px;
+    }
+
+    .operations-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .route-card,
+    .alerts-card {
+        min-height: 272px;
+        padding: 19.2px;
+    }
+
+    .route-card h2 {
+        font-size: 18.2px;
+    }
+
+    .route-list {
+        gap: 24px;
+    }
+
+    .route-item {
+        min-height: 41.6px;
+        font-size: 12px;
+    }
+
+    .alerts-label {
+        font-size: 12px;
+    }
+
+    .alert-list {
+        gap: 22.4px;
+    }
+
+    .alert-item {
+        font-size: 12px;
+    }
+
+    .jobs-card {
+        min-height: 232px;
+        padding: 16px;
+    }
+
+    .jobs-card h2 {
+        font-size: 15.6px;
+    }
+
+    thead th {
+        font-size: 12px;
+    }
+
+    tbody td {
+        font-size: 12px;
+        padding: 11.2px 4.8px;
+    }
+
+    .status {
+        min-width: 56px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 320px) {
+
+    .intro h1 {
+        font-size: 24.7px;
+    }
+
+    .stat-card {
+        height: 76.8px;
+    }
+
+    .operations-grid {
+        gap: 19.2px;
+    }
+
+    .route-item {
+        font-size: 12px;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 544px;
+    }
+
+}

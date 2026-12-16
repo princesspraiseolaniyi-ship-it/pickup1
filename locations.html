@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | Locations</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/locations.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <div data-site-header></div>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-container">
+
+            <!-- INTRODUCTION -->
+            <section class="intro">
+
+                <span class="eyebrow">
+                    YOUR ESTATE, YOUR SCHEDULE
+                </span>
+
+                <p class="intro-description">
+                    See all available pickup routes, dates,
+                    times and collection options.
+                </p>
+
+                <h1>
+                    Every location. One live schedule.
+                </h1>
+
+            </section>
+
+
+            <!-- SEARCH -->
+            <section class="search-section">
+
+                <label for="locationSearch">
+                    FIND A LOCATION
+                </label>
+
+                <input
+                    type="search"
+                    id="locationSearch"
+                    placeholder="Estate, neighbourhood or street..."
+                >
+
+            </section>
+
+
+            <!-- FILTERS -->
+            <nav class="filters">
+
+                <button class="filter active" data-filter="all">
+                    ALL ROUTES
+                </button>
+
+                <button class="filter" data-filter="aba">
+                    ABA ROAD
+                </button>
+
+                <button class="filter" data-filter="peter">
+                    PETER ODILI
+                </button>
+
+                <button class="filter" data-filter="woji">
+                    WOJI ROAD
+                </button>
+
+            </nav>
+
+
+            <!-- LOCATION CARDS -->
+            <section class="location-grid" id="locationGrid">
+
+
+                <!-- ABA ROAD -->
+                <article class="location-card aba-card"
+                    data-location="aba">
+
+                    <span class="location-tag">
+                        ACTIVE
+                    </span>
+
+                    <h2>
+                        Aba Road
+                    </h2>
+
+                    <p class="pickup-time">
+                        Tuesday · 7:00–9:00 AM
+                    </p>
+
+                    <div class="card-divider"></div>
+
+                    <div class="schedule-info">
+
+                        <span class="small-label">
+                            NEXT PICKUP
+                        </span>
+
+                        <h3>18 June</h3>
+
+                    </div>
+
+                    <div class="description">
+                        <span>Collection window · Weekly</span>
+                        <span>Estate pickup available</span>
+                    </div>
+
+                <button class="location-btn"
+        onclick="window.location.href='aba-road.html'">
+
+
+                        <span>See this location</span>
+                        <span>➜</span>
+
+                    </button>
+
+                </article>
+
+
+
+                <!-- PETER ODILI ROAD -->
+                <article class="location-card peter-card"
+                    data-location="peter">
+
+                    <span class="location-tag">
+                        ACTIVE
+                    </span>
+
+                    <h2>
+                        Peter Odili Road
+                    </h2>
+
+                    <p class="pickup-time">
+                        Thursday · 5:00 AM–12:00 PM
+                    </p>
+
+                    <div class="card-divider"></div>
+
+                    <div class="schedule-info">
+
+                        <span class="small-label">
+                            NEXT PICKUP
+                        </span>
+
+                        <h3>18 June</h3>
+
+                    </div>
+
+                    <div class="description">
+                        <span>Collection window · Weekly</span>
+                        <span>Estate pickup available</span>
+                    </div>
+
+                    <button class="location-btn"
+                        onclick="location.href='index.html?route=peter'">
+
+                        <span>See this location</span>
+                        <span>➜</span>
+
+                    </button>
+
+                </article>
+
+
+
+                <!-- WOJI ROAD -->
+                <article class="location-card woji-card"
+                    data-location="woji">
+
+                    <span class="location-tag">
+                        ACTIVE
+                    </span>
+
+                    <h2>
+                        Woji Road
+                    </h2>
+
+                    <p class="pickup-time">
+                        Saturday · 7:00–9:00 AM
+                    </p>
+
+                    <div class="card-divider"></div>
+
+                    <div class="schedule-info">
+
+                        <span class="small-label">
+                            NEXT PICKUP
+                        </span>
+
+                        <h3>18 June</h3>
+
+                    </div>
+
+                    <div class="description">
+                        <span>Collection window · Weekly</span>
+                        <span>Estate pickup available</span>
+                    </div>
+
+                    <button class="location-btn"
+                        onclick="location.href='index.html?route=woji'">
+
+                        <span>See this location</span>
+                        <span>➜</span>
+
+                    </button>
+
+                </article>
+
+            </section>
+
+
+            <!-- UNSUPPORTED AREA -->
+            <section class="unsupported-card">
+
+                <div class="unsupported-info">
+
+                    <h2>
+                        Unsupported area?
+                    </h2>
+
+                    <p>
+                        Can't see your estate? We're expanding our
+                        pickup coverage. Request your area and
+                        we'll let you know when service is available.
+                    </p>
+
+                </div>
+
+                <button class="request-btn"
+                    onclick="requestService()">
+
+                    <span>Request service here</span>
+                    <span>➜</span>
+
+                </button>
+
+            </section>
+
+
+            <!-- MESSAGE -->
+            <div class="message" id="message" role="status"
+                aria-live="polite"></div>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        const searchInput = document.getElementById("locationSearch");
+
+        const cards = document.querySelectorAll(".location-card");
+
+        const filters = document.querySelectorAll(".filter");
+
+
+        // SEARCH LOCATIONS
+        searchInput.addEventListener("input", function () {
+
+            const searchValue = this.value.toLowerCase();
+
+            cards.forEach(card => {
+
+                const locationName =
+                    card.querySelector("h2").textContent.toLowerCase();
+
+                card.style.display =
+                    locationName.includes(searchValue) ? "flex" : "none";
+
+            });
+
+        });
+
+
+        // FILTER LOCATIONS
+        filters.forEach(button => {
+
+            button.addEventListener("click", function () {
+
+                filters.forEach(filter => {
+                    filter.classList.remove("active");
+                });
+
+                this.classList.add("active");
+
+                const selected = this.dataset.filter;
+
+                cards.forEach(card => {
+
+                    card.style.display =
+                        selected === "all" ||
+                        card.dataset.location === selected
+                            ? "flex"
+                            : "none";
+
+                });
+
+            });
+
+        });
+
+
+
+
+        // REQUEST SERVICE
+        function requestService() {
+
+            const message = document.getElementById("message");
+
+            message.textContent =
+                "Thank you! Service request feature is ready to be connected.";
+
+            message.classList.add("show");
+
+        }
+
+    </script>
+
+
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | Activate Pickup</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/activate.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <div data-site-header></div>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-container">
+
+            <!-- INTRODUCTION -->
+            <section class="heading">
+
+                <span class="eyebrow">
+                    JOIN YOUR ESTATE
+                </span>
+
+                <h1>
+                    Activate pickup once.
+                </h1>
+
+                <p>
+                    Use the invitation code from your estate.
+                    We'll remember your address, schedule and
+                    pickup preferences.
+                </p>
+
+            </section>
+
+
+            <p style="margin-top:14px;font-size:15px">Already registered? <a href="signin.html" style="font-weight:800;text-decoration:underline">Sign in</a></p>
+
+            <!-- TOP CARDS -->
+            <section class="top-cards">
+
+
+                <!-- ESTATE CARD -->
+                <div class="card estate-card">
+
+                    <span class="step-label">
+                        STEP 1 OF 4
+                    </span>
+
+                    <label for="estateCode" class="field-label">
+                        ESTATE INVITATION CODE
+                    </label>
+
+                    <input
+                        type="text"
+                        id="estateCode"
+                        class="estate-input"
+                        value="EST-PH-014-BK2"
+                        placeholder="Enter invitation code"
+                    >
+
+                    <h2 class="estate-name">
+                        Riverside Court Estate
+                    </h2>
+
+                    <p class="estate-details">
+                        Aba Road · Tuesdays · 7:00–9:00 AM
+                    </p>
+
+                    <button
+                        class="continue-btn"
+                        onclick="continueEstate()"
+                    >
+                        <span>Continue with this estate</span>
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+
+                <!-- PROGRESS CARD -->
+                <div class="card progress-card">
+
+                    <div class="progress-item">
+
+                        <div class="progress-dot dot-lime"></div>
+
+                        <div class="progress-text">
+                            <h3>WhatsApp OTP</h3>
+                            <p>Verify the resident phone number.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-dot dot-lime"></div>
+
+                        <div class="progress-text">
+                            <h3>Confirm property</h3>
+                            <p>Saved to your estate account.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-dot dot-teal"></div>
+
+                        <div class="progress-text">
+                            <h3>Assign QR</h3>
+                            <p>Saved to your estate account.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-dot dot-yellow"></div>
+
+                        <div class="progress-text">
+                            <h3>Set reminders</h3>
+                            <p>Saved to your estate account.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- PROPERTY IDENTITY CARD -->
+            <section class="property-card">
+
+                <div class="property-info">
+
+                    <span class="property-label">
+                        PROPERTY IDENTITY
+                    </span>
+
+                    <h2>
+                        Your property QR connects every collection
+                        to Pickup.
+                    </h2>
+
+                    <p>
+                        Crew scans PQR-ABR-204 at collection.
+                        Operations receives the job, crew, route,
+                        GPS and timestamp in one verified record.
+                    </p>
+
+                </div>
+
+
+                <!-- QR BOX -->
+                <div class="qr-box">
+
+                    <h3>
+                        PQR<br>
+                        204
+                    </h3>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- VERIFY BUTTON -->
+            <button
+                class="verify-btn"
+                onclick="verifyPhone()"
+            >
+                <span>Verify my phone</span>
+                <span>→</span>
+            </button>
+
+
+            <!-- MESSAGE -->
+            <div
+                id="message"
+                class="message"
+                role="status"
+                aria-live="polite"
+            ></div>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+function showMessage(t){var m=document.getElementById("message");m.textContent=t;m.classList.add("show")}
+function go(){var c=document.getElementById("estateCode").value.trim().toUpperCase();
+ if(c.length<6){showMessage("Please enter your estate invitation code.");return}
+ PickupStore.set({estateCode:c});location.href="verify.html"}
+function continueEstate(){go()}
+function verifyPhone(){go()}
+</script>
+
+
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+</html>

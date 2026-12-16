@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pickup - Service Zone Control</title>
+    <link rel="stylesheet" href="css/service zone control.css">
+</head>
+
+<body>
+    
+    <header class="top-header">
+        <div class="logo">PICK<span>U</span>P</div>
+        <button class="operations-button" type="button">OPERATIONS</button>
+    </header>
+
+    <main class="page-container">
+
+        <!-- PAGE HEADING -->
+        <header class="page-heading">
+            <h1>Control every active service zone.</h1>
+            <p>
+                Publish recurring schedules, holiday exceptions, route capacity
+                and partner assignments from one source.
+            </p>
+        </header>
+
+
+        <!-- MAIN TWO-COLUMN LAYOUT -->
+        <section class="main-layout">
+
+            <!-- LEFT: SERVICE ZONES -->
+            <section class="zones-panel">
+
+                <h2>Service zones</h2>
+
+                <!-- ZONE SUMMARY -->
+                <div class="zone-summary">
+                    <span class="summary-pill active-pill">ACTIVE 18</span>
+                    <span class="summary-pill paused-pill">PAUSED 2</span>
+                    <span class="summary-pill coming-pill">COMING SOON 4</span>
+                </div>
+
+
+                <!-- ABA ROAD -->
+                <article class="zone-card aba-card">
+
+                    <div class="zone-information">
+                        <span class="zone-status published-status">PUBLISHED</span>
+
+                        <h3>Aba Road</h3>
+
+                        <p>Tuesday · 7:00–9:00 AM</p>
+
+                        <span class="zone-partner">CleanCo PH · 24 stops</span>
+                    </div>
+
+                    <button class="edit-button" type="button">
+                        <span>Edit</span>
+                        <span class="arrow">➜</span>
+                    </button>
+
+                </article>
+
+
+                <!-- PETER ODILI ROAD -->
+                <article class="zone-card peter-card">
+
+                    <div class="zone-information">
+                        <span class="zone-status action-status">ACTION</span>
+
+                        <h3>Peter Odili Road</h3>
+
+                        <p>Thursday · 8:00–10:00 AM</p>
+
+                        <span class="zone-partner">Unassigned · 19 stops</span>
+                    </div>
+
+                    <button class="edit-button" type="button">
+                        <span>Edit</span>
+                        <span class="arrow">➜</span>
+                    </button>
+
+                </article>
+
+
+                <!-- WOJI ROAD -->
+                <article class="zone-card woji-card">
+
+                    <div class="zone-information">
+                        <span class="zone-status published-status">PUBLISHED</span>
+
+                        <h3>Woji Road</h3>
+
+                        <p>Saturday · 7:00–9:00 AM</p>
+
+                        <span class="zone-partner">GreenRoute · 22 stops</span>
+                    </div>
+
+                    <button class="edit-button" type="button">
+                        <span>Edit</span>
+                        <span class="arrow">➜</span>
+                    </button>
+
+                </article>
+
+
+                <!-- GRA PHASE 2 -->
+                <article class="zone-card gra-card">
+
+                    <div class="zone-information">
+                        <span class="zone-status draft-status">DRAFT</span>
+
+                        <h3>GRA Phase 2</h3>
+
+                        <p>Coming 01 July</p>
+
+                        <span class="zone-partner">Pending · — stops</span>
+                    </div>
+
+                    <button class="edit-button" type="button">
+                        <span>Edit</span>
+                        <span class="arrow">➜</span>
+                    </button>
+
+                </article>
+
+            </section>
+
+
+            <!-- RIGHT: SCHEDULE EDITOR AND PREVIEW -->
+            <aside class="right-panel">
+
+                <!-- EDIT SCHEDULE -->
+                <section class="schedule-card">
+
+                    <h2>Edit schedule</h2>
+
+                    <p class="schedule-location">ABA ROAD · EST-PH-014</p>
+
+                    <form class="schedule-form">
+
+                        <div class="form-group">
+                            <label for="cadence">CADENCE</label>
+                            <select id="cadence" name="cadence">
+                                <option>Weekly · Tuesday</option>
+                                <option>Weekly · Wednesday</option>
+                                <option>Weekly · Thursday</option>
+                                <option>Weekly · Friday</option>
+                                <option>Weekly · Saturday</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pickup-window">PICKUP WINDOW</label>
+                            <input
+                                type="text"
+                                id="pickup-window"
+                                name="pickup-window"
+                                value="7:00–9:00 AM"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="effective-date">EFFECTIVE DATE</label>
+                            <input
+                                type="text"
+                                id="effective-date"
+                                name="effective-date"
+                                value="18 June 2026"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="route-capacity">ROUTE CAPACITY</label>
+                            <input
+                                type="text"
+                                id="route-capacity"
+                                name="route-capacity"
+                                value="24 stops"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="partner">PARTNER</label>
+                            <select id="partner" name="partner">
+                                <option>CleanCo PH</option>
+                                <option>GreenRoute</option>
+                                <option>Unassigned</option>
+                            </select>
+                        </div>
+
+                        <button class="publish-button" type="submit">
+                            <span>Publish schedule change</span>
+                            <span class="arrow">➜</span>
+                        </button>
+
+                    </form>
+
+                </section>
+
+
+                <!-- CHANGE PREVIEW -->
+                <section class="preview-card">
+
+                    <span class="preview-label">CHANGE PREVIEW</span>
+
+                    <h2>182 customers will be notified.</h2>
+
+                    <p>
+                        WhatsApp and SMS will explain the new effective
+                        date and replacement window.
+                    </p>
+
+                    <button class="preview-button" type="button">
+                        <span>Preview notification</span>
+                        <span class="arrow">➜</span>
+                    </button>
+
+                </section>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

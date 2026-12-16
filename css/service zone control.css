@@ -1,0 +1,688 @@
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+    background: #fffdf7;
+    color: #171717;
+    min-height: 100vh;
+    font-size: 16px;
+}
+
+
+
+/* HEADER */
+
+.top-header {
+    width: 100%;
+    min-height: 62px;
+    background: #d4ef45;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: #080808;
+}
+
+.logo span {
+    color: #087747;
+}
+
+.operations-button {
+    background: #171717;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 11px 19px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.operations-button:hover {
+    background: #087747;
+    transform: translateY(-2px);
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* =========================
+   PAGE CONTAINER
+========================= */
+
+.page-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 18px 22px 45px;
+}
+
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    max-width: 650px;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   MAIN TWO-COLUMN LAYOUT
+========================= */
+
+.main-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(330px, 1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+
+/* =========================
+   SERVICE ZONES PANEL
+========================= */
+
+.zones-panel {
+    background: #fff;
+    border: 1.5px solid #171717;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 4px 5px 0 #171717;
+    transition: box-shadow 0.25s ease;
+}
+
+.zones-panel > h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+
+/* ZONE SUMMARY */
+
+.zone-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.summary-pill {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 85px;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.active-pill {
+    background: #087747;
+    color: #fff;
+}
+
+.paused-pill {
+    background: #ffe77d;
+    color: #171717;
+}
+
+.coming-pill {
+    background: #36ceca;
+    color: #171717;
+}
+
+
+/* =========================
+   INDIVIDUAL ZONE CARDS
+========================= */
+
+.zone-card {
+    width: 100%;
+    min-height: 145px;
+    padding: 14px;
+    margin-bottom: 18px;
+
+    border: 1.5px solid #171717;
+    border-radius: 12px;
+    box-shadow: 4px 5px 0 #171717;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        filter 0.25s ease;
+}
+
+.zone-card:last-child {
+    margin-bottom: 0;
+}
+
+.zone-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 7px 9px 0 #171717;
+    filter: brightness(0.98);
+}
+
+
+/* ZONE CARD COLOURS */
+
+.aba-card {
+    background: #ffe77d;
+}
+
+.peter-card {
+    background: #36ceca;
+}
+
+.woji-card {
+    background: #d4ef45;
+}
+
+.gra-card {
+    background: #dff7ef;
+}
+
+
+/* ZONE INFORMATION */
+
+.zone-information {
+    min-width: 0;
+}
+
+.zone-status {
+    display: inline-block;
+    min-width: 75px;
+    text-align: center;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+.published-status {
+    background: #087747;
+    color: white;
+}
+
+.action-status {
+    background: #d4ef45;
+    color: #171717;
+}
+
+.draft-status {
+    background: white;
+    color: #171717;
+}
+
+.zone-information h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.zone-information p {
+    font-size: 13px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.zone-partner {
+    display: block;
+    font-size: 12px;
+    color: #777;
+    line-height: 1.4;
+}
+
+
+/* EDIT BUTTON */
+
+.edit-button {
+    flex-shrink: 0;
+    width: 112px;
+    min-height: 42px;
+    padding: 0 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #171717;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.edit-button:hover {
+    background: #171717;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   RIGHT PANEL
+========================= */
+
+.right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+
+/* =========================
+   EDIT SCHEDULE CARD
+========================= */
+
+.schedule-card {
+    background: #ffe77d;
+    border: 1.5px solid #171717;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 4px 5px 0 #171717;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.schedule-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 7px 9px 0 #171717;
+}
+
+.schedule-card h2 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.schedule-location {
+    color: #777;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 27px;
+}
+
+
+/* SCHEDULE FORM */
+
+.schedule-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 43px;
+    padding: 0 12px;
+
+    border: 1.5px solid #171717;
+    border-radius: 8px;
+    background: white;
+    color: #171717;
+
+    font-size: 13px;
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #087747;
+    box-shadow: 0 0 0 3px rgba(8, 119, 71, 0.15);
+}
+
+
+/* PUBLISH BUTTON */
+
+.publish-button {
+    width: 100%;
+    max-width: 265px;
+    min-height: 44px;
+    padding: 0 16px;
+    margin-top: 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #171717;
+    color: white;
+    border: none;
+    border-radius: 25px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.publish-button:hover {
+    background: #087747;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   CHANGE PREVIEW CARD
+========================= */
+
+.preview-card {
+    background: #dff7ef;
+    border: 1.5px solid #171717;
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 4px 5px 0 #171717;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.preview-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 7px 9px 0 #171717;
+}
+
+.preview-label {
+    display: inline-block;
+    background: #36ceca;
+    color: #171717;
+    border-radius: 20px;
+    padding: 8px 13px;
+
+    font-size: 9px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.preview-card h2 {
+    font-size: 20px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.preview-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+
+/* PREVIEW BUTTON */
+
+.preview-button {
+    width: 100%;
+    max-width: 240px;
+    min-height: 43px;
+    padding: 0 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: white;
+    color: #171717;
+    border: none;
+    border-radius: 25px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.preview-button:hover {
+    background: #d4ef45;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   ARROW HOVER EFFECT
+========================= */
+
+.arrow {
+    display: inline-block;
+    transition: transform 0.25s ease;
+}
+
+button:hover .arrow {
+    transform: translateX(5px);
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+button:focus-visible {
+    outline: 3px solid #168cff;
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 850px) {
+
+    .main-layout {
+        grid-template-columns: minmax(0, 1.2fr) minmax(290px, 1fr);
+        gap: 20px;
+    }
+
+    .zone-card {
+        min-height: 155px;
+    }
+
+    .edit-button {
+        width: 95px;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 650px) {
+
+    .page-container {
+        padding: 22px 15px 35px;
+    }
+
+    .page-heading {
+        margin-bottom: 25px;
+    }
+
+    .page-heading h1 {
+        font-size: 29px;
+    }
+
+    .page-heading p {
+        font-size: 13px;
+    }
+
+    .main-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .zones-panel {
+        padding: 15px;
+    }
+
+    .zones-panel > h2 {
+        font-size: 21px;
+    }
+
+    .zone-card {
+        min-height: 145px;
+        padding: 13px;
+    }
+
+    .zone-information h3 {
+        font-size: 18px;
+    }
+
+    .zone-information p {
+        font-size: 12px;
+    }
+
+    .zone-partner {
+        font-size: 11px;
+    }
+
+    .edit-button {
+        width: 95px;
+        min-height: 40px;
+        font-size: 12px;
+    }
+
+    .right-panel {
+        gap: 22px;
+    }
+
+    .schedule-card,
+    .preview-card {
+        padding: 18px;
+    }
+
+    .schedule-card h2 {
+        font-size: 22px;
+    }
+
+    .preview-card h2 {
+        font-size: 19px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE SCREENS
+========================= */
+
+@media (max-width: 390px) {
+
+    .page-heading h1 {
+        font-size: 25px;
+    }
+
+    .zone-card {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .edit-button {
+        width: 100%;
+    }
+
+    .summary-pill {
+        font-size: 9px;
+        min-width: 75px;
+    }
+
+    .schedule-card h2 {
+        font-size: 20px;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}

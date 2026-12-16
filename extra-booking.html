@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PICKUP | Book an Extra Pickup</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+<body>
+<div data-site-header></div>
+<main class="dash">
+<span class="tag">EXTRA PICKUP</span><h1>Book an extra pickup.</h1>
+<p class="sub">Your regular estate service stays included. Choose when you need one more collection.</p>
+<div class="split">
+<form class="card" id="f" novalidate>
+<div class="fld"><label for="date">PICKUP DATE</label><input id="date" type="date" required></div>
+<div class="fld"><label for="win">COLLECTION WINDOW</label><select id="win" required><option value="">Select a window</option><option>9:00–11:00 AM</option><option>2:00–4:00 PM</option></select></div>
+<div class="fld"><label for="notes">NOTES (OPTIONAL)</label><textarea id="notes" rows="3" maxlength="300" placeholder="Where should the crew collect from?"></textarea></div>
+<p class="err" id="e" role="status" aria-live="polite"></p>
+<button class="btn btn-lime" type="submit">Continue to payment <span>→</span></button>
+</form>
+<aside class="card c-yellow"><span class="tag" style="background:#171717;color:#fff">ADD-ON ORDER</span><h2>Extra pickup</h2>
+<div class="row"><span>Route</span><b id="sRoute">Aba Road</b></div>
+<div class="row"><span>Estate</span><b id="sEstate">Your estate</b></div>
+<div class="row"><span>Service</span><b>₦3,500</b></div>
+<div class="row"><span>Payment fee</span><b>Included</b></div>
+<a class="link" href="dashboard.html">← Back to dashboard</a></aside>
+</div></main>
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+<script>var s=PickupStore.get(),r=PickupUI.R[s.route]||PickupUI.R.aba,d=document.getElementById("date"),e=document.getElementById("e");
+document.getElementById("sRoute").textContent=r[0];if(s.property&&s.property.estate)document.getElementById("sEstate").textContent=s.property.estate;
+function iso(x){return x.getFullYear()+"-"+("0"+(x.getMonth()+1)).slice(-2)+"-"+("0"+x.getDate()).slice(-2)}
+var t=new Date();t.setDate(t.getDate()+1);d.min=iso(t);
+if(s.extra&&s.extra.date&&s.extra.status!=="paid"){d.value=s.extra.date;document.getElementById("win").value=s.extra.window||"";document.getElementById("notes").value=s.extra.notes||""}
+document.getElementById("f").addEventListener("submit",function(ev){ev.preventDefault();
+if(!d.value||d.value<d.min){e.textContent="Choose a pickup date from tomorrow onwards.";return}
+var w=document.getElementById("win").value;if(!w){e.textContent="Choose a collection window.";return}
+PickupStore.set({extra:{status:"draft",date:d.value,window:w,notes:document.getElementById("notes").value.trim(),amount:3500,route:r[0],
+ estate:(s.property&&s.property.estate)||"",house:(s.property&&s.property.house)||""}});location.href="extra-checkout.html"});</script>
+</body>
+</html>

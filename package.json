@@ -1,0 +1,9 @@
+{
+  "name": "pickup-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PICKUP: customer pickup website (static HTML/CSS/JS)",
+  "scripts": {
+    "start": "npx --yes http-server . -p 8000 -c-1 -o /locations.html"
+  }
+}

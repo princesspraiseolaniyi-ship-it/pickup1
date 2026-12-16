@@ -1,0 +1,489 @@
+
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--black);
+    -webkit-font-smoothing: antialiased;
+}
+
+.main-container {
+    width: 90%;
+    max-width: 1920px;
+
+    margin: 36.8px auto 0;
+}
+
+.intro {
+    margin-bottom: 40px;
+}
+
+.step-label {
+    display: inline-block;
+
+    background: var(--teal);
+    color: #111;
+
+    padding: 9.6px 20.8px;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 16px;
+}
+
+.intro h1 {
+    font-size: 30px;
+    line-height: 1.15;
+
+    font-weight: 800;
+    letter-spacing: -1px;
+
+    margin-bottom: 8px;
+}
+
+.intro p {
+    font-size: 14.4px;
+    line-height: 1.5;
+
+    color: #888;
+}
+
+.welcome-card {
+    width: 100%;
+    min-height: 264px;
+
+    padding: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 32px;
+
+    background: var(--green);
+    color: white;
+
+    border: 1.5px solid var(--black);
+    border-radius: 16px;
+
+    box-shadow: 6.4px 8px 0 var(--black);
+}
+
+.welcome-content {
+    flex: 1;
+}
+
+.complete-label {
+    display: inline-block;
+
+    background: var(--lime);
+    color: #111;
+
+    padding: 9.6px 19.2px;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 20.8px;
+}
+
+.welcome-content h2 {
+    font-size: 23.4px;
+    font-weight: 800;
+
+    margin-bottom: 8px;
+}
+
+.address {
+    font-size: 12.8px;
+    font-weight: 600;
+
+    margin-bottom: 19.2px;
+}
+
+.schedule-info {
+    font-size: 12px;
+    line-height: 1.6;
+
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.schedule-info span {
+    margin: 0 8px;
+}
+
+.dashboard-btn {
+    width: 264px;
+    min-height: 56px;
+
+    padding: 12.8px 19.2px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    flex-shrink: 0;
+
+    background: white;
+    color: #111;
+
+    border-radius: 48px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    transition: 0.2s;
+}
+
+.dashboard-btn:hover {
+    background: var(--lime);
+    transform: translateY(-2px);
+}
+
+.arrow {
+    font-size: 16px;
+}
+
+.bottom-cards {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 28.8px;
+
+    margin-top: 38.4px;
+
+    align-items: stretch;
+}
+
+.pickup-card {
+    min-height: 312px;
+
+    padding: 19.2px;
+
+    background: var(--yellow);
+
+    border: 1.5px solid var(--black);
+    border-radius: 16px;
+
+    box-shadow: 6.4px 8px 0 var(--black);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.next-label {
+    display: inline-block;
+
+    background: #151515;
+    color: white;
+
+    padding: 9.6px 17.6px;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 19.2px;
+}
+
+.pickup-card h2 {
+    font-size: 18.2px;
+    font-weight: 800;
+
+    margin-bottom: 8px;
+}
+
+.pickup-card h3 {
+    font-size: 17.6px;
+    font-weight: 800;
+
+    margin-bottom: 20.8px;
+}
+
+.pickup-card p {
+    max-width: 512px;
+
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: #625a3e;
+
+    margin-bottom: 24px;
+}
+
+.details-btn {
+    width: 232px;
+    min-height: 43.2px;
+
+    margin-top: auto;
+
+    padding: 11.2px 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    background: white;
+    color: #111;
+
+    border-radius: 48px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    transition: 0.2s;
+}
+
+.details-btn:hover {
+    background: var(--lime);
+    transform: translateY(-2px);
+}
+
+.reminders-card {
+    min-height: 312px;
+
+    padding: 19.2px;
+
+    background: white;
+
+    border: 1.5px solid var(--black);
+    border-radius: 16px;
+
+    box-shadow: 6.4px 8px 0 var(--black);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.reminders-card h2 {
+    font-size: 15.6px;
+    font-weight: 800;
+
+    margin-bottom: 19.2px;
+}
+
+.reminder-item {
+    display: flex;
+    align-items: center;
+
+    gap: 14.4px;
+
+    margin-bottom: 14.4px;
+}
+
+.reminder-dot {
+    width: 20.8px;
+    height: 20.8px;
+
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+.lime-dot {
+    background: var(--lime);
+}
+
+.teal-dot {
+    background: var(--teal);
+}
+
+.yellow-dot {
+    background: var(--yellow);
+}
+
+.reminder-item p {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.preferences-btn {
+    width: 232px;
+    min-height: 43.2px;
+
+    margin-top: auto;
+
+    padding: 11.2px 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    background: #151515;
+    color: white;
+
+    border-radius: 48px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    transition: 0.2s;
+}
+
+.preferences-btn:hover {
+    background: var(--green);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+
+    .main-container {
+        width: 92%;
+    }
+
+    .welcome-card {
+        min-height: 240px;
+    }
+
+    .welcome-content h2 {
+        font-size: 20.8px;
+    }
+
+    .bottom-cards {
+        gap: 20.8px;
+    }
+
+    .pickup-card,
+    .reminders-card {
+        min-height: 304px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .page {
+        border-width: 4.8px;
+    }
+
+    .main-container {
+        width: calc(100% - 48px);
+        margin-top: 32px;
+    }
+
+    .intro {
+        margin-bottom: 32px;
+    }
+
+    .intro h1 {
+        font-size: 23px;
+    }
+
+    .intro p {
+        font-size: 12.8px;
+    }
+
+    .welcome-card {
+        min-height: 304px;
+
+        padding: 24px;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 24px;
+    }
+
+    .welcome-content h2 {
+        font-size: 22.1px;
+    }
+
+    .schedule-info {
+        font-size: 12px;
+    }
+
+    .dashboard-btn {
+        width: 280px;
+        min-height: 51.2px;
+    }
+
+    .bottom-cards {
+        grid-template-columns: 1fr;
+        gap: 28.8px;
+        margin-top: 32px;
+    }
+
+    .pickup-card,
+    .reminders-card {
+        min-height: 304px;
+        padding: 24px;
+    }
+
+    .pickup-card h2 {
+        font-size: 20.8px;
+    }
+
+    .pickup-card h3 {
+        font-size: 15.6px;
+    }
+
+    .pickup-card p {
+        font-size: 12.8px;
+    }
+
+    .reminders-card h2 {
+        font-size: 18.2px;
+    }
+
+    .reminder-item p {
+        font-size: 12.8px;
+    }
+
+    .reminder-dot {
+        width: 24px;
+        height: 24px;
+    }
+
+    .details-btn,
+    .preferences-btn {
+        width: 264px;
+        min-height: 51.2px;
+        font-size: 12.8px;
+    }
+
+}
+
+@media (max-width: 340px) {
+
+    .intro h1 {
+        font-size: 21px;
+    }
+
+    .welcome-content h2 {
+        font-size: 19.5px;
+    }
+
+    .schedule-info {
+        font-size: 12px;
+    }
+
+}

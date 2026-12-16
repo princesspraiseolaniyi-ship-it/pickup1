@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | Verify Resident</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/verify.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <div data-site-header></div>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-container">
+
+            <!-- INTRODUCTION -->
+            <section class="intro">
+
+                <span class="eyebrow">
+                    STEP 2 OF 4
+                </span>
+
+                <h1>Verify the resident.</h1>
+
+                <p>
+                    We use your phone to protect the estate invitation
+                    and deliver service updates.
+                </p>
+
+            </section>
+
+
+            <!-- MAIN VERIFICATION LAYOUT -->
+            <section class="verification-layout">
+
+
+                <!-- LEFT COLUMN -->
+                <div class="left-column">
+
+                    <!-- ESTATE INFORMATION -->
+                    <article class="estate-card">
+
+                        <span class="estate-tag">
+                            ESTATE CONFIRMED
+                        </span>
+
+                        <h2>Riverside Court Estate</h2>
+
+                        <p class="estate-address">
+                            Aba Road · EST-PH-014-BK2
+                        </p>
+
+                        <p class="estate-description">
+                            Your estate profile and pickup schedule.
+                        </p>
+
+                    </article>
+
+
+                    <!-- WHY WE VERIFY -->
+                    <article class="why-card">
+
+                        <h2>Why we verify once</h2>
+
+                        <div class="reason">
+
+                            <span class="reason-dot"></span>
+
+                            <p>
+                                Protects the estate invitation.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <span class="reason-dot"></span>
+
+                            <p>
+                                Connects reminders to the right person.
+                            </p>
+
+                        </div>
+
+
+                        <div class="reason">
+
+                            <span class="reason-dot"></span>
+
+                            <p>
+                                Links support and pickup history.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+
+                <!-- RIGHT COLUMN: VERIFICATION FORM -->
+                <section class="verification-card">
+
+                    <form id="verificationForm">
+
+                        <!-- PHONE NUMBER -->
+                        <div class="form-group">
+
+                            <label for="phone">
+                                WHATSAPP PHONE
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="+234 800 000 0000"
+                                autocomplete="tel"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- OTP -->
+                        <div class="form-group otp-group">
+
+                            <label>
+                                WHATSAPP OTP CODE
+                            </label>
+
+                            <div class="otp-inputs">
+
+                                <input
+                                    type="text"
+                                    class="otp-box"
+                                    maxlength="1"
+                                    inputmode="numeric"
+                                    aria-label="OTP digit 1"
+                                    required
+                                >
+
+                                <input
+                                    type="text"
+                                    class="otp-box"
+                                    maxlength="1"
+                                    inputmode="numeric"
+                                    aria-label="OTP digit 2"
+                                    required
+                                >
+
+                                <input
+                                    type="text"
+                                    class="otp-box"
+                                    maxlength="1"
+                                    inputmode="numeric"
+                                    aria-label="OTP digit 3"
+                                    required
+                                >
+
+                                <input
+                                    type="text"
+                                    class="otp-box"
+                                    maxlength="1"
+                                    inputmode="numeric"
+                                    aria-label="OTP digit 4"
+                                    required
+                                >
+
+                                <input
+                                    type="text"
+                                    class="otp-box"
+                                    maxlength="1"
+                                    inputmode="numeric"
+                                    aria-label="OTP digit 5"
+                                    required
+                                >
+
+                                <input
+                                    type="text"
+                                    class="otp-box"
+                                    maxlength="1"
+                                    inputmode="numeric"
+                                    aria-label="OTP digit 6"
+                                    required
+                                >
+
+                            </div>
+
+                            <p class="otp-hint">
+                                Request a new OTP in 00:30.
+                            </p>
+
+                        </div>
+
+
+                        <!-- RESIDENT NAME -->
+                        <div class="form-group">
+
+                            <label for="residentName">
+                                FULL NAME
+                            </label>
+
+                            <input
+                                type="text"
+                                id="residentName"
+                                name="residentName"
+                                placeholder="Ada Chidinma"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- ESTATE CODE -->
+                        <div class="form-group">
+
+                            <label for="estateCode">
+                                ESTATE CODE
+                            </label>
+
+                            <input
+                                type="text"
+                                id="estateCode"
+                                name="estateCode"
+                                value="EST-PH-014-BK2"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- CONSENT -->
+                        <div class="consent-row">
+
+                            <input
+                                type="checkbox"
+                                id="consent"
+                                name="consent"
+                                required
+                            >
+
+                            <label for="consent">
+                                Send essential updates, safety and
+                                collection messages.
+                            </label>
+
+                        </div>
+
+
+                        <!-- VERIFY BUTTON -->
+                        <button
+                            type="submit"
+                            class="verify-btn"
+                        >
+
+                            <span>Verify and continue</span>
+
+                            <span class="arrow">➜</span>
+
+                        </button>
+
+
+                        <!-- FORM MESSAGE -->
+                        <p
+                            class="form-message"
+                            id="formMessage"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </section>
+
+            </section>
+
+
+            <!-- BACK LINK -->
+            <a href="activate.html" class="back-link">
+
+                <span>Back to invitation</span>
+
+                <span>←</span>
+
+            </a>
+
+        </main>
+
+    </div>
+
+
+    <!-- OTP INTERACTION -->
+    <script>
+
+        const otpInputs = document.querySelectorAll(".otp-box");
+
+        // Automatically move to the next OTP box
+        otpInputs.forEach((input, index) => {
+
+            input.addEventListener("input", function () {
+
+                this.value = this.value.replace(/[^0-9]/g, "");
+
+                if (this.value && index < otpInputs.length - 1) {
+                    otpInputs[index + 1].focus();
+                }
+
+            });
+
+
+            // Move backwards when deleting
+            input.addEventListener("keydown", function (event) {
+
+                if (
+                    event.key === "Backspace" &&
+                    !this.value &&
+                    index > 0
+                ) {
+                    otpInputs[index - 1].focus();
+                }
+
+            });
+
+
+            // Support pasting a complete OTP
+            input.addEventListener("paste", function (event) {
+
+                event.preventDefault();
+
+                const pasted = event.clipboardData
+                    .getData("text")
+                    .replace(/\D/g, "")
+                    .slice(0, 6);
+
+                pasted.split("").forEach((digit, i) => {
+                    otpInputs[i].value = digit;
+                });
+
+                otpInputs[Math.min(pasted.length, 5)].focus();
+
+            });
+
+        });
+
+
+        // FORM SUBMISSION
+        document.getElementById("verificationForm")
+            .addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                const message = document.getElementById("formMessage");
+
+                const otp = Array.from(otpInputs)
+                    .map(input => input.value)
+                    .join("");
+
+                if (otp.length !== 6) {
+
+                    message.textContent =
+                        "Please enter your complete 6-digit OTP.";
+
+                    message.style.color = "#b42318";
+
+                    return;
+
+                }
+
+                PickupStore.set({customer:{name:document.getElementById("residentName").value.trim(),phone:document.getElementById("phone").value.trim(),verified:false},estateCode:document.getElementById("estateCode").value.trim()});message.textContent="Demo mode: the code was not checked because no OTP service is connected. Continuing…";message.style.color="#087b4c";setTimeout(function(){location.href="property.html"},900);
+
+            });
+
+    </script>
+
+
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+
+</html>

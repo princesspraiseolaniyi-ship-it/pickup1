@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | Confirm Extra Pickup</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/extra-checkout.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <div data-site-header></div>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-container">
+
+            <!-- PAGE INTRODUCTION -->
+            <section class="intro">
+
+                <span class="eyebrow">
+                    SECURE CHECKOUT
+                </span>
+
+                <h1>
+                    Confirm the extra pickup.
+                </h1>
+
+                <p>
+                    Pay securely by card, bank transfer or USSD.
+                    Your regular estate service remains included.
+                </p>
+
+            </section>
+
+
+            <!-- CHECKOUT CONTENT -->
+            <section class="checkout-layout">
+
+
+                <!-- LEFT: PICKUP SUMMARY -->
+                <article class="summary-card">
+
+                    <span class="summary-tag">
+                        ADD-ON ORDER
+                    </span>
+
+                    <h2>
+                        Extra pickup
+                    </h2>
+
+                    <p class="estate-name" id="sumRoute">Aba Road · Riverside Court Estate</p>
+
+                    <p class="pickup-date" id="sumDate"></p>
+
+                    <div class="summary-divider"></div>
+
+
+                    <div class="summary-row">
+
+                        <span>Service</span>
+
+                        <strong>₦3,500</strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Payment fee</span>
+
+                        <strong>Included</strong>
+
+                    </div>
+
+
+                    <div class="summary-total">
+
+                        <span>TOTAL</span>
+
+                        <strong>₦3,500</strong>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- RIGHT: PAYMENT FORM -->
+                <section class="payment-card">
+
+                    <h2 class="payment-title">
+                        Choose payment method
+                    </h2>
+
+
+                    <!-- PAYMENT OPTIONS -->
+                    <div class="payment-tabs">
+
+                        <button
+                            class="payment-tab active"
+                            type="button"
+                            data-method="card">
+
+                            Card
+
+                        </button>
+
+                        <button
+                            class="payment-tab"
+                            type="button"
+                            data-method="bank">
+
+                            Bank transfer
+
+                        </button>
+
+                        <button
+                            class="payment-tab"
+                            type="button"
+                            data-method="ussd">
+
+                            USSD
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- CARD PAYMENT -->
+                    <div class="payment-panel active" id="cardPanel">
+
+                        <div class="bank-content"><h3>Card</h3><p>You will enter your card details on the payment provider's secure page. PICKUP never sees or stores your card details.</p></div>
+
+                    </div>
+
+
+                    <!-- BANK TRANSFER -->
+                    <div class="payment-panel" id="bankPanel">
+
+                        <div class="bank-content">
+
+                            <h3>Bank transfer</h3>
+
+                            <p>
+                                Your bank transfer instructions
+                                will be provided by the payment provider.
+                            </p>
+
+                            <div class="bank-detail">
+                                <span>Amount to pay</span>
+                                <strong>₦3,500</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- USSD -->
+                    <div class="payment-panel" id="ussdPanel">
+
+                        <div class="ussd-content">
+
+                            <h3>Pay with USSD</h3>
+
+                            <p>
+                                Select your bank and follow the
+                                payment instructions provided
+                                by your payment provider.
+                            </p>
+
+                            <select id="bankSelect">
+
+                                <option value="">
+                                    Select your bank
+                                </option>
+
+                                <option>Access Bank</option>
+                                <option>GTBank</option>
+                                <option>First Bank</option>
+                                <option>UBA</option>
+                                <option>Zenith Bank</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PAYMENT BUTTON -->
+                    <button class="pay-btn" id="payButton" type="button">
+
+                        <span id="payButtonText">
+                            Pay ₦3,500 securely
+                        </span>
+
+                        <span>➜</span>
+
+                    </button>
+
+
+                    <p class="secure-note">
+                        SECURE PAYMENT · PROTECTED CHECKOUT
+                    </p>
+
+                    <p class="payment-message" id="paymentMessage"
+                       role="status" aria-live="polite"></p>
+
+                </section>
+
+            </section>
+
+
+            <!-- PAYMENT CONFIRMATION -->
+            <section class="confirmation-card" aria-live="polite"><div class="confirmation-info"><span class="confirmed-tag">NOT PAID YET</span>
+<h2>Extra pickup · awaiting payment</h2><p>Your extra pickup is confirmed only after the payment provider confirms your payment.</p></div>
+<a class="dashboard-btn" href="dashboard.html"><span>Back to dashboard</span><span>➜</span></a></section>
+
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+var ex=PickupStore.get().extra;
+document.addEventListener("DOMContentLoaded",function(){
+if(!ex||!ex.date||ex.status==="paid"){location.replace(ex&&ex.status==="paid"?"extra-confirmed.html":"extra-booking.html");return}
+document.getElementById("sumRoute").textContent=(ex.route||"")+(ex.estate?" · "+ex.estate:"");
+document.getElementById("sumDate").textContent=PickupUI.fmt(new Date(ex.date+"T12:00:00"),true)+" · "+ex.window});
+var tabs=document.querySelectorAll(".payment-tab"),panels=document.querySelectorAll(".payment-panel"),
+ btn=document.getElementById("payButton"),btnText=document.getElementById("payButtonText"),msg=document.getElementById("paymentMessage"),method="card";
+var LABEL={card:"Pay ₦3,500 securely",bank:"Continue with bank transfer",ussd:"Continue with USSD"};
+function say(t,ok){msg.textContent=t;msg.style.color=ok?"#087b4c":"#b42318"}
+tabs.forEach(function(t){t.addEventListener("click",function(){method=t.dataset.method;
+ tabs.forEach(function(x){x.classList.remove("active")});panels.forEach(function(p){p.classList.remove("active")});
+ t.classList.add("active");document.getElementById(method+"Panel").classList.add("active");btnText.textContent=LABEL[method];msg.textContent=""})});
+btn.addEventListener("click",function(){
+ var bank=document.getElementById("bankSelect").value;
+ if(method==="ussd"&&!bank){say("Please select your bank.");return}
+ var ep=(window.PICKUP_CONFIG||{}).paymentEndpoint;
+ if(!ep){ex.status="awaiting_payment";ex.method=method;PickupStore.set({extra:ex});
+  say("Payments are not connected yet, so nothing was charged. Opening your booking status…",true);
+  setTimeout(function(){location.href="extra-confirmed.html"},1200);return}
+ btn.disabled=true;
+ fetch(ep,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service:"extra_pickup",date:ex.date,window:ex.window,channel:method,bank:bank})})
+  .then(function(r){return r.json()}).then(function(d){if(!d.authorization_url)throw 0;
+   ex.status="pending";ex.method=method;PickupStore.set({extra:ex});location.href=d.authorization_url})
+  .catch(function(){btn.disabled=false;say("We could not start the payment. Nothing was charged. Please try again.")});
+});
+</script>
+
+
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PICKUP | Report Saved</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+<body>
+<div data-site-header></div>
+<main class="dash narrow">
+<span class="tag">REPORT SAVED</span><h1>Report saved on this device.</h1>
+<p class="sub">It has not been sent to PICKUP support yet because no backend is connected.</p>
+<section class="card c-mint"><div id="rows"></div>
+<div class="actions"><a class="btn btn-lime" href="report received.html">Submit. <span>→</span></a><a class="btn btn-light" href="report.html">Report another issue <span>→</span></a></div></section></main>
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+<script>var l=PickupStore.get().reports||[],x=l[l.length-1];if(!x){location.replace("report.html")}else{
+var rows=document.getElementById("rows");[["Issue",x.issue],["Address",x.address],["Details",x.details],["Saved",new Date(x.at).toLocaleString("en-GB")]].forEach(function(p){
+if(!p[1])return;var r=document.createElement("div");r.className="row";var a=document.createElement("span"),b=document.createElement("b");a.textContent=p[0];b.textContent=p[1];r.appendChild(a);r.appendChild(b);rows.appendChild(r)})}</script>
+</body>
+</html>

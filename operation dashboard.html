@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pickup Operations Dashboard</title>
+    <link rel="stylesheet" href="css/operation dashboard.css">
+</head>
+
+<body>
+
+    <header class="top-header">
+        <div class="logo">PICK<span>U</span>P</div>
+        <button class="operations-button" type="button">OPERATIONS</button>
+    </header>
+
+    <main class="page-container">
+
+        <section class="page-heading">
+            <span class="live-label">LIVE CONTROL</span>
+            <h1>Today's pickup network.</h1>
+            <p>
+                Monitor jobs, routes, crews, service exceptions
+                and the money moving through Pickup.
+            </p>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card scheduled">
+                <span>SCHEDULED</span>
+                <h2>186</h2>
+            </div>
+
+            <div class="stat-card assigned">
+                <span>ASSIGNED</span>
+                <h2>179</h2>
+            </div>
+
+            <div class="stat-card completed">
+                <span>COMPLETED</span>
+                <h2>124</h2>
+            </div>
+
+            <div class="stat-card exceptions">
+                <span>EXCEPTIONS</span>
+                <h2>7</h2>
+            </div>
+
+        </section>
+
+        <section class="dashboard-grid">
+
+            <div class="route-card">
+
+                <h2>Live route health</h2>
+
+                <div class="route-list">
+
+                    <a href="#" class="route-item route-turquoise">
+                        <span>ABA ROAD · 18/24 STOPS</span>
+                        <span class="arrow">➜</span>
+                    </a>
+
+                    <a href="#" class="route-item route-green">
+                        <span>WOJI ROAD · COMPLETE</span>
+                        <span class="arrow">➜</span>
+                    </a>
+
+                    <a href="#" class="route-item route-lime">
+                        <span>PETER ODILI · UNASSIGNED</span>
+                        <span class="arrow">➜</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="attention-card">
+
+                <span class="attention-label">NEEDS ATTENTION</span>
+
+                <div class="attention-list">
+
+                    <a href="#" class="attention-item">
+                        <span>7 jobs need assignment</span>
+                        <span class="arrow">➜</span>
+                    </a>
+
+                    <a href="#" class="attention-item">
+                        <span>2 routes above capacity</span>
+                        <span class="arrow">➜</span>
+                    </a>
+
+                    <a href="#" class="attention-item">
+                        <span>Vehicle PHC-118 expires</span>
+                        <span class="arrow">➜</span>
+                    </a>
+
+                    <a href="#" class="attention-item">
+                        <span>3 customer reports open</span>
+                        <span class="arrow">➜</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="jobs-card">
+
+            <h2>Today's jobs</h2>
+
+            <div class="jobs-table-wrapper">
+
+                <table class="jobs-table">
+
+                    <thead>
+                        <tr>
+                            <th>JOB</th>
+                            <th>ZONE</th>
+                            <th>CREW</th>
+                            <th>STOPS</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td data-label="JOB"><strong>JOB-1806-024</strong></td>
+                            <td data-label="ZONE">Aba Road</td>
+                            <td data-label="CREW">CRW-031</td>
+                            <td data-label="STOPS">18 / 24</td>
+                            <td data-label="STATUS">
+                                <span class="status-badge on-route">ON ROUTE</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="JOB"><strong>JOB-1806-025</strong></td>
+                            <td data-label="ZONE">Woji Road</td>
+                            <td data-label="CREW">CRW-018</td>
+                            <td data-label="STOPS">22 / 22</td>
+                            <td data-label="STATUS">
+                                <span class="status-badge completed-status">COMPLETED</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="JOB"><strong>JOB-1806-026</strong></td>
+                            <td data-label="ZONE">Peter Odili</td>
+                            <td data-label="CREW">—</td>
+                            <td data-label="STOPS">0 / 19</td>
+                            <td data-label="STATUS">
+                                <span class="status-badge action-status">ACTION</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

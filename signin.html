@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PICKUP | Sign in</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+<body>
+<div data-site-header></div>
+<main class="dash narrow">
+<span class="tag">WELCOME BACK</span><h1>Sign in.</h1><p class="sub">We send a one-time code to your WhatsApp number.</p>
+<form class="card" id="f" novalidate>
+<div class="fld"><label for="phone">WHATSAPP PHONE</label><input id="phone" type="tel" placeholder="+234 800 000 0000" autocomplete="tel" required></div>
+<div class="fld"><label for="otp">6-DIGIT CODE</label><input id="otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" required></div>
+<p class="err" id="e" role="status" aria-live="polite"></p>
+<button class="btn btn-lime" type="submit">Sign in <span>→</span></button>
+<p>New to PICKUP? <a class="link" href="activate.html">Activate your estate</a></p>
+</form></main>
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+<script>var f=document.getElementById("f"),e=document.getElementById("e");
+f.addEventListener("submit",function(ev){ev.preventDefault();e.className="err";
+var p=document.getElementById("phone").value.trim(),o=document.getElementById("otp").value.trim();
+if(p.replace(/\D/g,"").length<10){e.textContent="Enter a valid WhatsApp phone number.";return}
+if(!/^\d{6}$/.test(o)){e.textContent="Enter the 6-digit code.";return}
+var c=PickupStore.get().customer||{};c.phone=p;c.verified=false;PickupStore.set({customer:c});
+e.className="err ok";e.textContent="Demo mode: the code was not checked because no OTP service is connected. Continuing…";
+setTimeout(function(){location.href="dashboard.html"},800)});</script>
+</body>
+</html>

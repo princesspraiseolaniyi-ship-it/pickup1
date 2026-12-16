@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | Dashboard</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/base.css">
+
+    <!-- FAVICON -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div data-site-header></div>
+
+
+    <!-- DASHBOARD CONTENT -->
+    <main class="dash">
+
+        <span class="tag">YOUR DASHBOARD</span>
+
+        <h1>
+            Hello,
+            <span data-bind="firstName">there</span>.
+        </h1>
+
+        <!-- GUEST MESSAGE -->
+        <p class="card c-yellow" id="guest" hidden>
+            You are not signed in.
+            <a class="link" href="signin.html">Sign in</a>
+            or
+            <a class="link" href="activate.html">activate your estate</a>
+            to personalise this page.
+        </p>
+
+        <!-- PROPERTY DETAILS -->
+        <p class="sub">
+            <span data-bind="house">Your property</span>
+            ·
+            <span id="routeName">Aba Road</span>
+        </p>
+
+
+        <!-- DASHBOARD CARDS -->
+        <section class="grid">
+
+            <!-- CARD 1: NEXT PICKUP -->
+            <article class="card c-yellow">
+
+                <span class="tag">NEXT PICKUP</span>
+
+                <h2 id="nextDay">Tuesday</h2>
+
+                <p id="nextWin">7:00 AM – 9:00 AM</p>
+
+                <!-- BUTTON -->
+                <a class="btn btn-light" href="index.html">
+                    Route details
+                    <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- CARD 2: REMINDERS -->
+            <article class="card c-green">
+
+                <span class="tag" style="background:var(--lime)">
+                    REMINDERS
+                </span>
+
+                <h2>Stay informed</h2>
+
+                <p>
+                    WhatsApp, SMS and push updates before and during pickup.
+                </p>
+
+                <!-- BUTTON -->
+                <a class="btn btn-lime" href="reminders.html">
+                    Manage reminders
+                    <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- CARD 3: EXTRA PICKUP -->
+            <article class="card c-mint">
+
+                <span class="tag">EXTRA PICKUP</span>
+
+                <h2>Need another collection?</h2>
+
+                <p id="extraStatus">
+                    No extra pickup booked yet.
+                </p>
+
+                <!-- BUTTON -->
+                <a class="btn" id="extraLink" href="extra-booking.html">
+                    Book extra pickup
+                    <span>→</span>
+                </a>
+
+            </article>
+
+
+            <!-- CARD 4: REPORT A PROBLEM -->
+            <article class="card">
+
+                <span class="tag">PROBLEM?</span>
+
+                <h2>Something got missed?</h2>
+
+                <p>
+                    Tell us what happened and we will check the route.
+                </p>
+
+                <!-- BUTTON -->
+                <a class="report-btn" href="report.html">
+                    Report a missed pickup
+                    <span>→</span>
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <div data-site-footer></div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/layout.js"></script>
+
+    <script>
+        (function () {
+
+            var s = PickupStore.get();
+            var U = PickupUI;
+            var r = U.R[s.route] || U.R.aba;
+            var e = s.extra;
+
+            document.getElementById('routeName').textContent = r[0];
+
+            document.getElementById('nextDay').textContent =
+                U.fmt(U.next(r[1]), true);
+
+            document.getElementById('nextWin').textContent =
+                r[2] + ' – ' + r[3];
+
+            if (!s.customer) {
+                document.getElementById('guest').hidden = false;
+            }
+
+            if (e && e.date) {
+
+                var M = {
+                    paid: 'Extra pickup booked and paid.',
+                    awaiting_payment: 'Extra pickup saved and waiting for payment. Nothing has been charged.',
+                    pending: 'Payment is being confirmed.',
+                    failed: 'Payment failed. You can try again.',
+                    draft: 'Extra pickup started but not paid yet.'
+                };
+
+                document.getElementById('extraStatus').textContent =
+                    (M[e.status] || M.draft) +
+                    ' (' + U.fmt(new Date(e.date + 'T12:00:00')) + ')';
+
+                var l = document.getElementById('extraLink');
+
+                l.href = 'extra-confirmed.html';
+
+                l.firstChild.textContent = 'View extra pickup ';
+
+            }
+
+        })();
+    </script>
+
+</body>
+</html>

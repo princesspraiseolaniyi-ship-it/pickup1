@@ -1,0 +1,545 @@
+
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--black);
+    -webkit-font-smoothing: antialiased;
+}
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--white);
+    
+    padding-bottom: 40px;
+}
+
+.main-container {
+    width: 92%;
+    max-width: 1760px;
+    margin: 36.8px auto 0;
+}
+
+.intro {
+    margin-bottom: 35.2px;
+}
+
+.eyebrow {
+    display: inline-block;
+
+    background: var(--teal);
+    color: #111;
+
+    border-radius: 48px;
+    padding: 9.6px 20.8px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 16px;
+}
+
+.intro h1 {
+    font-size: 30px;
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -1px;
+
+    margin-bottom: 8px;
+}
+
+.intro p {
+    max-width: 672px;
+
+    font-size: 14.4px;
+    line-height: 1.5;
+
+    color: #858585;
+}
+
+.verification-layout {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 0.75fr 1.5fr;
+
+    gap: 27.2px;
+
+    align-items: stretch;
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 27.2px;
+}
+
+.estate-card {
+    width: 100%;
+    min-height: 168px;
+
+    padding: 19.2px;
+
+    background: var(--green);
+    color: white;
+
+    border: 1.5px solid var(--black);
+    border-radius: 14.4px;
+
+    box-shadow: 6.4px 8px 0 var(--black);
+}
+
+.estate-tag {
+    display: inline-block;
+
+    background: var(--lime);
+    color: #111;
+
+    padding: 8px 14.4px;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 17.6px;
+}
+
+.estate-card h2 {
+    font-size: 17.6px;
+    font-weight: 800;
+
+    margin-bottom: 9.6px;
+}
+
+.estate-address {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.85);
+
+    margin-bottom: 14.4px;
+}
+
+.estate-description {
+    font-size: 12px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.why-card {
+    width: 100%;
+    flex: 1;
+
+    min-height: 272px;
+
+    padding: 19.2px;
+
+    background: var(--yellow);
+
+    border: 1.5px solid var(--black);
+    border-radius: 14.4px;
+
+    box-shadow: 6.4px 8px 0 var(--black);
+}
+
+.why-card h2 {
+    font-size: 17.6px;
+    font-weight: 800;
+
+    margin-bottom: 22.4px;
+}
+
+.reason {
+    display: flex;
+    align-items: center;
+
+    gap: 14.4px;
+
+    margin-bottom: 20.8px;
+}
+
+.reason-dot {
+    width: 20.8px;
+    height: 20.8px;
+
+    flex-shrink: 0;
+
+    background: var(--lime);
+
+    border-radius: 50%;
+}
+
+.reason p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.verification-card {
+    width: 100%;
+
+    padding: 20.8px;
+
+    background: white;
+
+    border: 1.5px solid var(--black);
+    border-radius: 14.4px;
+
+    box-shadow: 6.4px 8px 0 var(--black);
+}
+
+.verification-card form {
+    width: 100%;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 17.6px;
+}
+
+.form-group label {
+    display: block;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    color: #777;
+
+    margin-bottom: 8px;
+}
+
+.form-group > input {
+    width: 100%;
+    height: 40px;
+
+    padding: 0 14.4px;
+
+    border: 1px solid #777;
+    border-radius: 9.6px;
+
+    background: white;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    outline: none;
+}
+
+.form-group > input:focus {
+    border-color: var(--teal);
+
+    box-shadow: 0 0 0 2px rgba(54, 201, 194, 0.15);
+}
+
+.form-group input::placeholder {
+    color: #777;
+}
+
+.otp-group {
+    margin-top: 19.2px;
+}
+
+.otp-inputs {
+    display: flex;
+    align-items: center;
+
+    gap: 9.6px;
+
+    margin-top: 8px;
+}
+
+.otp-box {
+    width: 40px;
+    height: 43.2px;
+
+    flex-shrink: 0;
+
+    text-align: center;
+
+    background: #fff;
+
+    border: 1px solid #777;
+    border-radius: 9.6px;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+
+    outline: none;
+}
+
+.otp-box:focus {
+    border-color: var(--teal);
+
+    background: #d9f7ef;
+
+    box-shadow: 0 0 0 2px rgba(54, 201, 194, 0.15);
+}
+
+.otp-box:first-child,
+.otp-box:nth-child(2),
+.otp-box:nth-child(3),
+.otp-box:nth-child(4) {
+    background: #d9f7ef;
+}
+
+.otp-hint {
+    font-size: 12px;
+    color: #999;
+
+    margin-top: 12.8px;
+}
+
+.consent-row {
+    display: flex;
+    align-items: center;
+
+    gap: 11.2px;
+
+    margin-top: 20.8px;
+    margin-bottom: 22.4px;
+}
+
+.consent-row input {
+    width: 19.2px;
+    height: 19.2px;
+
+    flex-shrink: 0;
+
+    accent-color: var(--lime);
+
+    cursor: pointer;
+}
+
+.consent-row label {
+    font-size: 12px;
+    color: #777;
+
+    cursor: pointer;
+}
+
+.verify-btn {
+    width: 200px;
+    min-height: 40px;
+
+    background: var(--lime);
+    color: #111;
+
+    border: none;
+    border-radius: 48px;
+
+    padding: 9.6px 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12.8px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.verify-btn:hover {
+    background: #c3df35;
+    transform: translateY(-2px);
+}
+
+.arrow {
+    font-size: 16px;
+}
+
+.form-message {
+    font-size: 12px;
+    line-height: 1.5;
+
+    margin-top: 14.4px;
+}
+
+.back-link {
+    width: 208px;
+
+    margin-top: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: #171717;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.back-link:hover {
+    color: var(--green);
+}
+
+@media (max-width: 700px) {
+
+    .main-container {
+        width: 92%;
+    }
+
+    .verification-layout {
+        grid-template-columns: 0.75fr 1.5fr;
+        gap: 19.2px;
+    }
+
+    .verification-card {
+        padding: 17.6px;
+    }
+
+    .otp-inputs {
+        gap: 8px;
+    }
+
+    .otp-box {
+        width: 36.8px;
+        height: 40px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .main-container {
+        width: calc(100% - 48px);
+        margin-top: 28.8px;
+    }
+
+    .intro {
+        margin-bottom: 27.2px;
+    }
+
+    .intro h1 {
+        font-size: 23px;
+    }
+
+    .intro p {
+        font-size: 12.8px;
+    }
+
+    .verification-layout {
+        grid-template-columns: 1fr;
+        gap: 27.2px;
+    }
+
+    .left-column {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 19.2px;
+    }
+
+    .estate-card {
+        min-height: 216px;
+        padding: 16px;
+    }
+
+    .why-card {
+        min-height: 216px;
+        padding: 16px;
+    }
+
+    .estate-card h2,
+    .why-card h2 {
+        font-size: 16px;
+    }
+
+    .reason {
+        gap: 9.6px;
+        margin-bottom: 16px;
+    }
+
+    .reason p {
+        font-size: 12px;
+    }
+
+    .verification-card {
+        padding: 22.4px;
+    }
+
+    .form-group > input {
+        height: 51.2px;
+        font-size: 14.4px;
+    }
+
+    .otp-box {
+        width: 51.2px;
+        height: 54.4px;
+        font-size: 15.6px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .otp-inputs {
+        gap: 12.8px;
+    }
+
+    .otp-hint {
+        font-size: 12px;
+    }
+
+    .consent-row label {
+        font-size: 12px;
+    }
+
+    .verify-btn {
+        width: 256px;
+        min-height: 51.2px;
+        font-size: 12.8px;
+    }
+
+    .back-link {
+        margin-top: 32px;
+        font-size: 12.8px;
+    }
+
+}
+
+@media (max-width: 340px) {
+
+    .intro h1 {
+        font-size: 21px;
+    }
+
+    .left-column {
+        grid-template-columns: 1fr;
+    }
+
+    .estate-card,
+    .why-card {
+        min-height: auto;
+    }
+
+    .otp-inputs {
+        gap: 8px;
+    }
+
+    .otp-box {
+        width: 46.4px;
+        height: 51.2px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .otp-inputs { gap: 6px; }
+    .otp-box { flex: 1; min-width: 0; width: auto; }
+}

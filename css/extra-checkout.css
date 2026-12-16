@@ -1,0 +1,591 @@
+
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--black);
+    -webkit-font-smoothing: antialiased;
+}
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--white);
+    
+    padding-bottom: 40px;
+}
+
+.main-container {
+    width: 92%;
+    max-width: 1760px;
+    margin: 36.8px auto 0;
+}
+
+.intro {
+    width: 100%;
+}
+
+.eyebrow {
+    display: inline-block;
+
+    background: var(--teal);
+    color: #111;
+
+    border-radius: 48px;
+    padding: 9.6px 20.8px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 16px;
+}
+
+.intro h1 {
+    font-size: 30px;
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -1px;
+
+    margin-bottom: 8px;
+}
+
+.intro p {
+    max-width: 672px;
+
+    font-size: 14.4px;
+    line-height: 1.5;
+
+    color: #858585;
+}
+
+.checkout-layout {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 0.65fr 1.1fr;
+
+    gap: 27.2px;
+
+    align-items: start;
+
+    margin-top: 22.4px;
+}
+
+.summary-card {
+    min-width: 100%;
+    min-height: 326.4px;
+
+    padding: 19.2px;
+
+    background: var(--yellow);
+
+    border: 1.5px solid var(--black);
+    border-radius: 16px;
+
+    box-shadow: 6.4px 8px 0 var(--black);
+}
+
+.summary-tag {
+    display: inline-block;
+
+    background: #151515;
+    color: white;
+
+    padding: 8px 16px;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 19.2px;
+}
+
+.summary-card h2 {
+    font-size: 16.9px;
+    font-weight: 800;
+
+    margin-bottom: 11.2px;
+}
+
+.estate-name {
+    font-size: 12px;
+    color: #393323;
+
+    margin-bottom: 12.8px;
+}
+
+.pickup-date {
+    font-size: 12px;
+    color: #393323;
+}
+
+.summary-divider {
+    width: 100%;
+    height: 1px;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    margin: 19.2px 0;
+}
+
+.summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 16px;
+}
+
+.summary-row span {
+    font-size: 12px;
+}
+
+.summary-row strong {
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.summary-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 24px;
+}
+
+.summary-total span {
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.summary-total strong {
+    font-size: 20.8px;
+    font-weight: 900;
+}
+
+.payment-card {
+    min-width: 100%;
+    min-height: 420.8px;
+
+    padding: 19.2px;
+
+    background: #ffffff;
+
+    border: 1.5px solid var(--black);
+    border-radius: 16px;
+
+    box-shadow: 6.4px 8px 0 var(--black);
+}
+
+.payment-title {
+    font-size: 16.9px;
+    font-weight: 800;
+
+    margin-bottom: 16px;
+}
+
+.payment-tabs {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 11.2px;
+
+    margin-bottom: 27.2px;
+}
+
+.payment-tab {
+    width: 100%;
+    height: 40px;
+
+    background: white;
+
+    border: 1px solid #171717;
+    border-radius: 9.6px;
+
+    padding: 0 12.8px;
+
+    text-align: left;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.payment-tab:hover {
+    background: #effaf7;
+}
+
+.payment-tab.active {
+    background: #d9f7ef;
+    border-color: #171717;
+}
+
+.payment-panel {
+    display: none;
+}
+
+.payment-panel.active {
+    display: block;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 14.4px;
+}
+
+.form-group label {
+    display: block;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    color: #777;
+
+    margin-bottom: 6.4px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 33.6px;
+
+    background: #fff;
+
+    border: 1px solid #999;
+    border-radius: 9.6px;
+
+    padding: 0 12.8px;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: var(--teal);
+
+    box-shadow: 0 0 0 2px rgba(54, 201, 194, 0.15);
+}
+
+.form-group input::placeholder {
+    color: #777;
+}
+
+.card-details {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12.8px;
+}
+
+.bank-content,
+.ussd-content {
+    min-height: 136px;
+    padding: 8px 0;
+}
+
+.bank-content h3,
+.ussd-content h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 11.2px;
+}
+
+.bank-content p,
+.ussd-content p {
+    font-size: 12.8px;
+    line-height: 1.5;
+    color: #777;
+    margin-bottom: 16px;
+}
+
+.bank-detail {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.8px;
+    padding: 11.2px;
+    background: var(--mint);
+    border-radius: 8px;
+}
+
+.ussd-content select {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #999;
+    border-radius: 8px;
+    padding: 0 11.2px;
+    font-family: inherit;
+    font-size: 12.8px;
+    background: white;
+}
+
+.pay-btn {
+    width: 216px;
+    min-height: 36.8px;
+
+    margin-top: 16px;
+
+    background: var(--lime);
+    color: #111;
+
+    border: none;
+    border-radius: 48px;
+
+    padding: 9.6px 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12.8px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.pay-btn:hover {
+    background: #c3df35;
+    transform: translateY(-2px);
+}
+
+.secure-note {
+    font-size: 12px;
+    color: #777;
+
+    margin-top: 20.8px;
+}
+
+.payment-message {
+    font-size: 12.8px;
+    margin-top: 11.2px;
+    line-height: 1.4;
+}
+
+.confirmation-card {
+    width: 100%;
+    min-height: 139.2px;
+
+    margin-top: 35.2px;
+
+    padding: 19.2px;
+
+    background: #087b4c;
+
+    border: 1.5px solid #171717;
+    border-radius: 16px;
+
+    box-shadow: 6.4px 8px 0 #171717;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+}
+
+.confirmation-info {
+    min-width: 0;
+}
+
+.confirmed-tag {
+    display: inline-block;
+
+    background: var(--lime);
+    color: #111;
+
+    padding: 8px 16px;
+
+    border-radius: 48px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    margin-bottom: 14.4px;
+}
+
+.confirmation-info h2 {
+    color: white;
+
+    font-size: 17.6px;
+    font-weight: 800;
+
+    margin-bottom: 9.6px;
+}
+
+.confirmation-info p {
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.dashboard-btn {
+    min-width: 224px;
+
+    background: white;
+    color: #111;
+
+    border: none;
+    border-radius: 48px;
+
+    padding: 14.4px 17.6px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12.8px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.dashboard-btn:hover {
+    background: var(--lime);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+
+    .main-container {
+        width: 92%;
+    }
+
+    .checkout-layout {
+        grid-template-columns: 0.75fr 1.25fr;
+        gap: 19.2px;
+    }
+
+    .summary-card,
+    .payment-card {
+        padding: 16px;
+    }
+
+    .confirmation-info h2 {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 520px) {
+
+    .main-container {
+        width: calc(100% - 48px);
+        margin-top: 32px;
+    }
+
+    .intro h1 {
+        font-size: 24px;
+    }
+
+    .intro p {
+        font-size: 12.8px;
+    }
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+        gap: 27.2px;
+    }
+
+    .summary-card {
+        min-height: 304px;
+        padding: 22.4px;
+    }
+
+    .payment-card {
+        min-height: 416px;
+        padding: 22.4px;
+    }
+
+    .payment-title {
+        font-size: 18.2px;
+    }
+
+    .payment-tab {
+        height: 51.2px;
+        font-size: 14.4px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .form-group input {
+        height: 51.2px;
+        font-size: 14.4px;
+    }
+
+    .pay-btn {
+        width: 288px;
+        min-height: 51.2px;
+        font-size: 14.4px;
+    }
+
+    .confirmation-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px;
+    }
+
+    .confirmation-info h2 {
+        font-size: 15.6px;
+    }
+
+    .confirmation-info p {
+        font-size: 12.8px;
+    }
+
+    .dashboard-btn {
+        width: 288px;
+        min-height: 51.2px;
+        font-size: 12.8px;
+    }
+
+}
+
+@media (max-width: 320px) {
+
+    .intro h1 {
+        font-size: 21px;
+    }
+
+    .payment-tabs {
+        gap: 6.4px;
+    }
+
+    .payment-tab {
+        font-size: 12px;
+        padding: 0 8px;
+    }
+
+    .summary-total strong {
+        font-size: 18.2px;
+    }
+
+}

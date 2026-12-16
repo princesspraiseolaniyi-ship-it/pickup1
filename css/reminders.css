@@ -1,0 +1,510 @@
+
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--black);
+    -webkit-font-smoothing: antialiased;
+}
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--white);
+    
+    padding-bottom: 48px;
+}
+
+.main-container {
+    width: 86%;
+    max-width: 1760px;
+
+    margin: 35.2px auto 0;
+}
+
+.intro {
+    width: 100%;
+}
+
+.eyebrow {
+    display: inline-block;
+
+    background: var(--teal);
+    color: #111;
+
+    border-radius: 48px;
+
+    padding: 9.6px 20.8px;
+
+    font-size: 15.6px;
+    font-weight: 800;
+
+    margin-bottom: 17.6px;
+}
+
+.intro h1 {
+    max-width: 880px;
+
+    font-size: 30px;
+    line-height: 1.15;
+
+    font-weight: 800;
+    letter-spacing: -0.8px;
+
+    margin-bottom: 9.6px;
+}
+
+.intro-description {
+    font-size: 15.6px;
+    line-height: 1.5;
+
+    color: #858585;
+}
+
+.notification-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin-top: 25.6px;
+}
+
+.notification-card {
+    min-width: 0;
+    width: 75%;
+    height: 160px;
+
+    background: #ffffff;
+
+    border: 1.3px solid #171717;
+    border-radius: 17.6px;
+
+    box-shadow: 4.8px 6.4px 0 #171717;
+
+    padding: 14.4px;
+    gap: 8px;
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-start;
+}
+
+.notification-top {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 11.2px;
+}
+
+.channel-dot {
+    width: 36.8px;
+    height: 36.8px;
+
+    display: block;
+
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+.whatsapp-dot {
+    background: #087b4c;
+}
+
+.sms-dot {
+    background: #ffe77d;
+}
+
+.push-dot {
+    background: var(--teal);
+}
+
+.email-dot {
+    background: var(--lime);
+}
+
+.channel-status {
+    min-width: 70.4px;
+
+    text-align: center;
+
+    border-radius: 48px;
+
+    padding: 6.4px 11.2px;
+
+    font-size: 15.6px;
+    font-weight: 800;
+}
+
+.verified,
+.on {
+    background: var(--lime);
+    color: #111;
+}
+
+.off {
+    background: #f3f3f3;
+    color: #555;
+}
+
+.notification-card h2 {
+    font-size: 23.4px;
+    font-weight: 800;
+
+    letter-spacing: -0.2px;
+}
+
+.reminder-layout {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1.55fr 1fr;
+
+    gap: 27.2px;
+
+    margin-top: 38.4px;
+
+    align-items: start;
+}
+
+.timeline-card {
+    width: 100%;
+    height: 160px;
+    min-height: 371.2px;
+    padding: 20.8px;
+    background: var(--yellow);
+    border: 1.3px solid #171717;
+    border-radius: 16px;
+
+}
+
+.timeline-card h2 {
+    font-size: 23.4px;
+    font-weight: 800;
+
+    letter-spacing: -0.3px;
+
+    margin-bottom: 22.4px;
+}
+
+.timeline-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 27.2px;
+}
+
+.timeline-item {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+}
+
+.timeline-item > span {
+    font-size: 15.6px;
+    font-weight: 700;
+}
+
+.switch {
+    position: relative;
+
+    display: inline-block;
+
+    width: 36.8px;
+    height: 19.2px;
+
+    flex-shrink: 0;
+}
+
+.switch input {
+    width: 0;
+    height: 0;
+    opacity: 0;
+}
+
+.slider {
+    position: absolute;
+
+    cursor: pointer;
+
+    inset: 0;
+
+    background: #bdbdbd;
+
+    border-radius: 48px;
+
+    transition: 0.25s;
+}
+
+.slider:before {
+    position: absolute;
+
+    content: "";
+
+    width: 12.8px;
+    height: 12.8px;
+
+    left: 2px;
+    bottom: 2px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    transition: 0.25s;
+}
+
+.switch input:checked + .slider {
+    background: #087b4c;
+}
+
+.switch input:checked + .slider:before {
+    transform: translateX(17.6px);
+}
+
+.message-column {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 30.4px;
+}
+
+.next-message-card {
+    width: 100%;
+
+    min-height: 235.2px;
+
+    background: var(--mint);
+
+    border: 1.3px solid #171717;
+    border-radius: 16px;
+
+    box-shadow: 4.8px 6.4px 0 #171717;
+
+    padding: 17.6px;
+}
+
+.message-label {
+    display: inline-block;
+
+    background: var(--teal);
+    color: #111;
+
+    padding: 8px 16px;
+
+    border-radius: 48px;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    margin-bottom: 19.2px;
+}
+
+.next-message-card h2 {
+    font-size: 20.8px;
+    line-height: 1.2;
+
+    font-weight: 800;
+
+    letter-spacing: -0.2px;
+
+    margin-bottom: 16px;
+}
+
+.whatsapp-number {
+    font-size: 16px;
+    color: #777;
+
+    margin-bottom: 11.2px;
+}
+
+.quiet-hours {
+    font-size: 12px;
+    color: #555;
+}
+
+.save-btn {
+    width: 232px;
+    min-height: 40px;
+
+    background: var(--lime);
+    color: #111;
+
+    border: none;
+    border-radius: 48px;
+
+    padding: 11.2px 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    font-family: inherit;
+    font-size: 12.8px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.save-btn:hover {
+    background: #c3df35;
+    transform: translateY(-2px);
+}
+
+.arrow {
+    font-size: 16px;
+}
+
+.save-message {
+    display: none;
+
+    color: #087b4c;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    margin-top: -16px;
+}
+
+@media (max-width: 700px) {
+
+    .main-container {
+        width: 90%;
+    }
+
+    .reminder-layout {
+        grid-template-columns: 1.3fr 1fr;
+        gap: 19.2px;
+    }
+
+    .timeline-card {
+        padding: 17.6px;
+    }
+
+    .timeline-card h2 {
+        font-size: 15.6px;
+    }
+
+    .next-message-card h2 {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 520px) {
+
+    .main-container {
+        width: calc(100% - 48px);
+        margin-top: 32px;
+    }
+
+    .intro h1 {
+        font-size: 24px;
+    }
+
+    .intro-description {
+        font-size: 12.8px;
+    }
+
+    .notification-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .notification-card {
+        height: 120px;
+    }
+
+    .reminder-layout {
+        grid-template-columns: 1fr;
+        gap: 28.8px;
+        margin-top: 32px;
+    }
+
+    .timeline-card {
+        min-height: 352px;
+        padding: 22.4px;
+    }
+
+    .timeline-card h2 {
+        font-size: 18.2px;
+    }
+
+    .timeline-item > span {
+        font-size: 18.2px;
+    }
+
+    .timeline-list {
+        gap: 30.4px;
+    }
+
+    .next-message-card {
+        min-height: 240px;
+        padding: 22.4px;
+    }
+
+    .next-message-card h2 {
+        font-size: 18.2px;
+    }
+
+    .whatsapp-number,
+    .quiet-hours {
+        font-size: 12.8px;
+    }
+
+    .save-btn {
+        width: 288px;
+        min-height: 51.2px;
+        font-size: 14.4px;
+    }
+
+}
+
+@media (max-width: 320px) {
+
+    .intro h1 {
+        font-size: 21px;
+    }
+
+    .notification-card {
+        padding: 11.2px;
+    }
+
+    .channel-dot {
+        width: 32px;
+        height: 32px;
+    }
+
+    .notification-card h2 {
+        font-size: 12.8px;
+    }
+
+    .timeline-card h2 {
+        font-size: 15.6px;
+    }
+
+}

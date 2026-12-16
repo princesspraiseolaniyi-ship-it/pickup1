@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | Automatic Reminders</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/reminders.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- HEADER -->
+    <div data-site-header></div>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-container">
+
+        <!-- INTRODUCTION -->
+        <section class="intro">
+
+            <span class="eyebrow">
+                AUTOMATIC REMINDERS
+            </span>
+
+            <h1>
+                We remember. You get the update.
+            </h1>
+
+            <p class="intro-description">
+                Pickup updates arrive. Essential route and safety updates always stay on.
+            </p>
+
+        </section>
+
+
+        <!-- NOTIFICATION CHANNELS -->
+        <section class="notification-grid">
+
+            <!-- WHATSAPP -->
+            <article class="notification-card">
+
+                <div class="notification-top">
+
+                    <span class="channel-dot whatsapp-dot"></span>
+
+                    <span class="channel-status verified">
+                        VERIFIED
+                    </span>
+
+                </div>
+
+                <h2>WhatsApp</h2>
+
+            </article>
+
+
+            <!-- SMS -->
+            <article class="notification-card">
+
+                <div class="notification-top">
+
+                    <span class="channel-dot sms-dot"></span>
+
+                    <span class="channel-status on">
+                        ON
+                    </span>
+
+                </div>
+
+                <h2>SMS</h2>
+
+            </article>
+
+
+            <!-- PUSH -->
+            <article class="notification-card">
+
+                <div class="notification-top">
+
+                    <span class="channel-dot push-dot"></span>
+
+                    <span class="channel-status on">
+                        ON
+                    </span>
+
+                </div>
+
+                <h2>Push</h2>
+
+            </article>
+
+
+            <!-- EMAIL -->
+            <article class="notification-card">
+
+                <div class="notification-top">
+
+                    <span class="channel-dot email-dot"></span>
+
+                    <span class="channel-status off">
+                        OFF
+                    </span>
+
+                </div>
+
+                <h2>Email</h2>
+
+            </article>
+
+        </section>
+
+
+        <!-- REMINDER CONTENT -->
+        <section class="reminder-layout">
+
+
+            <!-- AUTOMATIC REMINDER TIMELINE -->
+            <div class="timeline-card">
+
+                <h2>Automatic reminder timeline</h2>
+
+
+                <div class="timeline-list">
+
+                    <div class="timeline-item">
+
+                        <span>Evening before · 6:00 PM</span>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="timeline-item">
+
+                        <span>One hour before window</span>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="timeline-item">
+
+                        <span>Crew is on the way</span>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="timeline-item">
+
+                        <span>Pickup completed</span>
+
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="timeline-item">
+
+                        <span>Delay or exception (always on)</span>
+
+                        <label class="switch">
+                            <input type="checkbox" checked disabled>
+                            <span class="slider"></span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- NEXT MESSAGE AND SAVE BUTTON -->
+            <div class="message-column">
+
+                <div class="next-message-card">
+
+                    <span class="message-label">
+                        NEXT MESSAGE
+                    </span>
+
+                    <h2>
+                        Your Aba Road pickup is tomorrow between 7:00 and 9:00 AM.
+                    </h2>
+
+                    <p class="whatsapp-number">
+                        WhatsApp · +234 *** **42
+                    </p>
+
+                    <p class="quiet-hours">
+                        Quiet hours · 9:00 PM–6:00 AM
+                    </p>
+
+                </div>
+
+
+                <button class="save-btn" id="saveSettings">
+
+                    <span>Save reminder settings</span>
+
+                    <span class="arrow">➜</span>
+
+                </button>
+
+                <p class="save-message" id="saveMessage">
+                    Your reminder settings have been saved.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script>
+var b=document.getElementById("saveSettings"),m=document.getElementById("saveMessage"),L=b.querySelector("span:first-child");
+var sw=Array.prototype.slice.call(document.querySelectorAll(".timeline-item input")),saved=PickupStore.get().reminders;
+if(saved)sw.forEach(function(i,n){if(!i.disabled&&n<saved.length)i.checked=saved[n]});
+b.addEventListener("click",function(){PickupStore.set({reminders:sw.map(function(i){return i.checked})});
+ m.textContent="Saved on this device. Connect your backend to apply these to WhatsApp and SMS.";m.style.display="block";L.textContent="Settings saved";
+ setTimeout(function(){m.style.display="none";L.textContent="Save reminder settings"},3000)});
+</script>
+
+
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+</html>

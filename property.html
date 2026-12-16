@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | Confirm Your Property</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/property.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <div data-site-header></div>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-container">
+
+            <!-- PAGE INTRODUCTION -->
+            <section class="intro">
+
+                <span class="step-label">
+                    STEP 3 OF 4
+                </span>
+
+                <h1>Confirm your property.</h1>
+
+                <p>
+                    This connects your household to the correct route,
+                    schedule and QR verification record.
+                </p>
+
+            </section>
+
+
+            <!-- TWO COLUMN SECTION -->
+            <section class="content-grid">
+
+
+                <!-- LEFT: PROPERTY SEARCH -->
+                <div class="property-search-card">
+
+                    <h2>Find your estate property</h2>
+
+                    <form id="propertyForm">
+
+                        <!-- ESTATE -->
+                        <div class="form-group">
+
+                            <label for="estate">
+                                ESTATE
+                            </label>
+
+                            <input
+                                type="text"
+                                id="estate"
+                                name="estate"
+                                value="Riverside Court Estate"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- HOUSE OR FLAT -->
+                        <div class="form-group">
+
+                            <label for="house">
+                                HOUSE OR FLAT
+                            </label>
+
+                            <input
+                                type="text"
+                                id="house"
+                                name="house"
+                                value="12 Riverside Close"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- NEARBY LANDMARK -->
+                        <div class="form-group">
+
+                            <label for="landmark">
+                                NEAREST LANDMARK
+                            </label>
+
+                            <input
+                                type="text"
+                                id="landmark"
+                                name="landmark"
+                                value="Opposite the pharmacy"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- FIND PROPERTY BUTTON -->
+                        <button
+                            type="submit"
+                            class="find-btn"
+                        >
+
+                            <span>Find my property</span>
+
+                            <span class="arrow">➜</span>
+
+                        </button>
+
+                    </form>
+
+
+                    <!-- PROPERTY MATCH -->
+                    <div class="match-card">
+
+                        <div class="match-info">
+
+                            <h3>
+                                12 Riverside Close · Aba Road route
+                            </h3>
+
+                        </div>
+
+                        <span class="match-badge">
+                            MATCH
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- RIGHT: PROPERTY QR -->
+                <div class="qr-verification-card">
+
+                    <span class="property-tag">
+                        PROPERTY QR
+                    </span>
+
+                    <h2>
+                        How should crew verify this stop?
+                    </h2>
+
+
+                    <!-- OPTION ONE -->
+                    <label class="qr-option">
+
+                        <input
+                            type="radio"
+                            name="qrMethod"
+                            value="existing"
+                            checked
+                        >
+
+                        <span class="option-content">
+
+                            <strong>
+                                Use the estate QR at the gate
+                            </strong>
+
+                            <small>
+                                PQR-ABR-204 · Active
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- OPTION TWO -->
+                    <label class="qr-option">
+
+                        <input
+                            type="radio"
+                            name="qrMethod"
+                            value="new"
+                        >
+
+                        <span class="option-content">
+
+                            <strong>
+                                Request a new QR sticker
+                            </strong>
+
+                            <small>
+                                Delivered in 3 working days
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- CONFIRM BUTTON -->
+                    <button
+                        type="button"
+                        class="confirm-btn"
+                        id="confirmBtn"
+                    >
+
+                        <span>Confirm property and QR</span>
+
+                        <span class="arrow">➜</span>
+
+                    </button>
+
+                    <p class="confirmation-message" id="confirmationMessage" role="status"></p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- PRIVACY INFORMATION -->
+            <section class="privacy-card">
+
+                <span class="privacy-label">
+                    PRIVACY BY DESIGN
+                </span>
+
+                <h2>
+                    Crew sees the property QR—not private account details.
+                </h2>
+
+                <p>
+                    Operations receives job, route, crew, GPS,
+                    timestamp and completion proof.
+                </p>
+
+            </section>
+
+
+
+            <!-- BACK LINK -->
+            <a href="verify.html" class="back-link">
+
+                <span>Back to phone verification</span>
+
+                <span>←</span>
+
+            </a>
+
+        </main>
+
+    </div>
+
+
+    <!-- BASIC PAGE INTERACTION -->
+    <script>
+var msg=document.getElementById("confirmationMessage");
+document.getElementById("propertyForm").addEventListener("submit",function(e){e.preventDefault();
+ msg.textContent="Demo mode: property lookup is not connected, so this sample match is not verified."});
+document.getElementById("confirmBtn").addEventListener("click",function(){
+ var f=function(id){return document.getElementById(id).value.trim()};
+ if(!f("estate")||!f("house")||!f("landmark")){msg.textContent="Please complete the estate, house and landmark fields.";msg.style.color="#b42318";return}
+ var m=document.querySelector('input[name="qrMethod"]:checked');
+ PickupStore.set({property:{estate:f("estate"),house:f("house"),landmark:f("landmark"),qr:m?m.value:"existing"}});
+ location.href="ready.html"});
+</script>
+
+
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+</html>

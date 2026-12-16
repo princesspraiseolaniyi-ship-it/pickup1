@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | Today's Pickup Network</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/ops.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <div data-site-header data-variant="staff"></div>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-container">
+
+            <!-- PAGE INTRODUCTION -->
+            <section class="intro">
+
+                <span class="page-label">
+                    OPS CONSOLE
+                </span>
+
+                <h1>Today's pickup network.</h1>
+
+                <p>
+                    Monitor jobs, routes, crews, service exceptions and the money moving through Pickup.
+                </p>
+
+            </section>
+
+
+            <!-- STATISTICS CARDS -->
+            <section class="stats-grid">
+
+                <article class="stat-card scheduled">
+                    <span class="stat-label">SCHEDULED</span>
+                    <h2>186</h2>
+                </article>
+
+                <article class="stat-card active">
+                    <span class="stat-label">ACTIVE</span>
+                    <h2>179</h2>
+                </article>
+
+                <article class="stat-card completed">
+                    <span class="stat-label">COMPLETED</span>
+                    <h2>124</h2>
+                </article>
+
+                <article class="stat-card exceptions">
+                    <span class="stat-label">EXCEPTIONS</span>
+                    <h2>7</h2>
+                </article>
+
+            </section>
+
+
+            <!-- ROUTE HEALTH AND ALERTS -->
+            <section class="operations-grid">
+
+
+                <!-- LIVE ROUTE HEALTH -->
+                <article class="route-card">
+
+                    <h2>Live route health</h2>
+
+                    <div class="route-list">
+
+                        <div class="route-item route-teal">
+
+                            <span>ABA ROAD · 84% STOPS</span>
+
+                            <span class="route-arrow">➜</span>
+
+                        </div>
+
+
+                        <div class="route-item route-green">
+
+                            <span>WOJI ROAD · ON TRACK</span>
+
+                            <span class="route-arrow">➜</span>
+
+                        </div>
+
+
+                        <div class="route-item route-lime">
+
+                            <span>PETER ODILI · UNASSIGNED</span>
+
+                            <span class="route-arrow">➜</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- OPERATIONS ALERTS -->
+                <article class="alerts-card">
+
+                    <span class="alerts-label">
+                        OPERATIONS
+                    </span>
+
+                    <div class="alert-list">
+
+                        <div class="alert-item">
+
+                            <p>7 jobs need assignment</p>
+
+                            <span>➜</span>
+
+                        </div>
+
+
+                        <div class="alert-item">
+
+                            <p>2 routes above capacity</p>
+
+                            <span>➜</span>
+
+                        </div>
+
+
+                        <div class="alert-item">
+
+                            <p>Vehicle PHC-THB expires</p>
+
+                            <span>➜</span>
+
+                        </div>
+
+
+                        <div class="alert-item">
+
+                            <p>3 customer reports open</p>
+
+                            <span>➜</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- TODAY'S JOBS TABLE -->
+            <section class="jobs-card">
+
+                <h2>Today's jobs</h2>
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>JOB</th>
+                                <th>ZONE</th>
+                                <th>CREW</th>
+                                <th>TIME</th>
+                                <th>STATUS</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <tr>
+
+                                <td>JOB-186-024</td>
+
+                                <td>Aba Road</td>
+
+                                <td>CREW-007</td>
+
+                                <td>08:26</td>
+
+                                <td>
+                                    <span class="status on-route">
+                                        ON ROUTE
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>JOB-186-025</td>
+
+                                <td>Woji Road</td>
+
+                                <td>CREW-009</td>
+
+                                <td>11:27</td>
+
+                                <td>
+                                    <span class="status on-track">
+                                        ON ROUTE
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>JOB-186-026</td>
+
+                                <td>Peter Odili</td>
+
+                                <td>—</td>
+
+                                <td>09:19</td>
+
+                                <td>
+                                    <span class="status action">
+                                        ACTION
+                                    </span>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+<script>
+(function(){var rows=[].slice.call(document.querySelectorAll("tbody tr")),cur=null,note=document.createElement("p");
+note.style.cssText="font-size:13px;margin-top:10px;color:#555";note.setAttribute("role","status");note.textContent="Demo data: connect your operations backend for live jobs.";
+document.querySelector(".table-wrapper").after(note);
+function show(key,fn,label){if(cur===key){cur=null;rows.forEach(function(r){r.hidden=false});note.textContent="Showing all jobs.";return}
+cur=key;var n=0;rows.forEach(function(r){var ok=fn(r);r.hidden=!ok;if(ok)n++});note.textContent="Showing "+n+" job(s): "+label+". Click again to clear."}
+function wire(el,fn){el.setAttribute("role","button");el.tabIndex=0;el.addEventListener("click",fn);el.addEventListener("keydown",function(e){if(e.key==="Enter")fn()})}
+document.querySelectorAll(".route-item").forEach(function(el){var z=el.textContent.trim().split("·")[0].trim().toLowerCase(),k=z.replace(" road","");
+ wire(el,function(){show(z,function(r){return r.children[1].textContent.toLowerCase().indexOf(k)>-1},z)})});
+document.querySelectorAll(".alert-item").forEach(function(el,i){wire(el,function(){
+ if(i===0)show("unassigned",function(r){return r.children[2].textContent.trim()==="—"},"jobs without a crew");
+ else note.textContent="Demo data: connect your operations backend to act on this alert."})});
+document.querySelector(".console-btn")&&0})();
+</script>
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+</html>

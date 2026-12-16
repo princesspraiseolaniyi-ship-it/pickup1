@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PICKUP | You're Ready for Pickup</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/ready.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <div data-site-header></div>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-container">
+
+            <!-- INTRODUCTION -->
+            <section class="intro">
+
+                <span class="step-label">
+                    STEP 4 OF 4
+                </span>
+
+                <h1>You're ready for Pickup.</h1>
+
+                <p>
+                    Your property, reminders and verified collection
+                    identity are now connected.
+                </p>
+
+            </section>
+
+
+            <!-- WELCOME CARD -->
+            <section class="welcome-card">
+
+                <div class="welcome-content">
+
+                    <span class="complete-label">
+                        SETUP COMPLETE
+                    </span>
+
+                    <h2>Welcome to Pickup, <span data-bind="firstName">Ada</span>.</h2>
+
+                    <p class="address">
+                        <span data-bind="house">12 Riverside Close</span> · Aba Road
+                    </p>
+
+                    <p class="schedule-info">
+                        Tuesday · 7:00–9:00 AM
+                        <span>·</span>
+                        QR PQR-ABR-204
+                        <span>·</span>
+                        WhatsApp + SMS on
+                    </p>
+
+                </div>
+
+
+                <a href="dashboard.html" class="dashboard-btn">
+
+                    <span>Open pickup dashboard</span>
+
+                    <span class="arrow">➜</span>
+
+                </a>
+
+            </section>
+
+
+
+            <!-- BOTTOM CARDS -->
+            <section class="bottom-cards">
+
+
+                <!-- NEXT PICKUP CARD -->
+                <article class="pickup-card">
+
+                    <span class="next-label">
+                        NEXT PICKUP
+                    </span>
+
+                    <h2><span data-next="Tuesday" data-fmt="long">Tuesday, 18 June</span></h2>
+
+                    <h3>7:00–9:00 AM</h3>
+
+                    <p>
+                        We'll remind you the evening before and when
+                        the crew is on the way.
+                    </p>
+
+
+                    <a href="index.html" class="details-btn">
+
+                        <span>View pickup details</span>
+
+                        <span class="arrow">➜</span>
+
+                    </a>
+
+                </article>
+
+
+
+                <!-- AUTOMATIC REMINDERS CARD -->
+                <article class="reminders-card">
+
+                    <h2>What happens automatically</h2>
+
+
+                    <div class="reminder-item">
+
+                        <span class="reminder-dot lime-dot"></span>
+
+                        <p>Reminder sent</p>
+
+                    </div>
+
+
+                    <div class="reminder-item">
+
+                        <span class="reminder-dot teal-dot"></span>
+
+                        <p>Crew identity shared</p>
+
+                    </div>
+
+
+                    <div class="reminder-item">
+
+                        <span class="reminder-dot lime-dot"></span>
+
+                        <p>Property QR scanned</p>
+
+                    </div>
+
+
+                    <div class="reminder-item">
+
+                        <span class="reminder-dot yellow-dot"></span>
+
+                        <p>Completion confirmed</p>
+
+                    </div>
+
+
+                    <a href="reminders.html" class="preferences-btn">
+
+                        <span>Manage preferences</span>
+
+                        <span class="arrow">➜</span>
+
+                    </a>
+
+                </article>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+</html>

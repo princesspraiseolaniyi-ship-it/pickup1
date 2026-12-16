@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PICKUP | Report a Missed Collection</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/report.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <script src="js/config.js"></script>
+    <script src="js/store.js"></script>
+</head>
+
+<body>
+
+<div data-site-header></div>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-label">REPORT A MISSED PICKUP</span>
+            <h1>Something got missed?<br>Let's fix it.</h1>
+            <p>
+                We already have your street, pickup window and collection route.
+                Confirm the issue and we'll handle the rest.
+            </p>
+            <span class="hero-button">AVERAGE RESPONSE • SAME DAY</span>
+        </div>
+
+        <div class="hero-illustration">
+            <svg viewBox="0 0 420 372" role="img" aria-label="Illustration of a collection truck">
+                <rect x="1" y="1" width="418" height="370" rx="29" fill="white" stroke="#20201F" stroke-width="2"/>
+                <circle cx="362" cy="46" r="22" fill="#D4EC4D"/>
+                <rect x="30" y="106" width="360" height="10" rx="5" fill="#DDF7F1"/>
+                <rect x="94" y="38" width="10" height="300" rx="5" fill="#DDF7F1"/>
+                <circle cx="99" cy="157" r="15" fill="#36D4D2"/>
+                <rect x="146" y="142" width="168" height="88" rx="14" fill="#FFD744" stroke="#20201F" stroke-width="2"/>
+                <path d="M274 174h40v42a14 14 0 0 1-14 14h-26z" fill="#36D4D2"/>
+                <circle cx="192" cy="228" r="14" fill="#20201F"/>
+                <circle cx="284" cy="228" r="14" fill="#20201F"/>
+                <text x="55" y="333" fill="#0A6B3A" font-size="10" font-weight="900" letter-spacing="1">WE'LL TRACE THE ROUTE</text>
+            </svg>
+        </div>
+    </section>
+
+    <section class="report-page" id="report">
+
+        <div class="report-header">
+            <div>
+                <span class="section-label">REPORT A PROBLEM</span>
+                <h2>Tell us what happened.</h2>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-steps">
+                    <span class="active">1 Issue</span>
+                    <span>2 Details</span>
+                    <span>3 Review</span>
+                </div>
+                <div class="progress-track"><span></span></div>
+            </div>
+        </div>
+
+        <div class="report-layout">
+
+            <form class="report-form-card">
+
+                <div class="form-step">
+                    <h3>1. What went wrong?</h3>
+                    <p class="form-intro">Choose the option that best matches your pickup.</p>
+
+                    <div class="issue-grid">
+                        <label class="issue-option selected">
+                            <input type="radio" name="issue" value="Truck never arrived" checked>
+                            <span class="option-number">01</span>
+                            <span class="selected-tag">SELECTED</span>
+                            <strong>Truck never arrived</strong>
+                            <small>No collection vehicle came.</small>
+                        </label>
+
+                        <label class="issue-option lime-option">
+                            <input type="radio" name="issue" value="My bags were skipped">
+                            <span class="option-number">02</span>
+                            <strong>My bags were skipped</strong>
+                            <small>Nearby bags were collected.</small>
+                        </label>
+
+                        <label class="issue-option cyan-option">
+                            <input type="radio" name="issue" value="Partial collection">
+                            <span class="option-number">03</span>
+                            <strong>Only some bags went</strong>
+                            <small>Only some bags were collected.</small>
+                        </label>
+
+                        <label class="issue-option cream-option">
+                            <input type="radio" name="issue" value="Something else">
+                            <span class="option-number">04</span>
+                            <strong>Something else</strong>
+                            <small>Tell us about another issue.</small>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-step" id="pickup">
+                    <h3>2. Confirm the pickup</h3>
+
+                    <div class="pickup-selection">
+                        <div>
+                            <span class="mini-label">YOUR COLLECTION AREA</span>
+                            <h4>Aba Road</h4>
+                        </div>
+                        <div class="pickup-info">
+                            <span><span data-next="Tuesday" data-fmt="long">Tuesday, 18 June</span></span>
+                            <strong>7:00 – 9:00 AM</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-step">
+                    <h3>3. Add helpful details</h3>
+
+                    <label class="upload-box" for="photo">
+                        <span class="upload-icon">↑</span>
+                        <span class="upload-text">
+                            <strong>Add a photo</strong>
+                            <small>Optional, but helpful if you're showing where the bags were left.</small>
+                            <span class="upload-action">UPLOAD PHOTO</span>
+                        </span>
+                    </label>
+                    <input class="file-input" type="file" id="photo" name="photo" accept="image/*">
+
+                    <div class="form-group">
+                        <label for="address">PICKUP ADDRESS</label>
+                        <input type="text" id="address" name="address" placeholder="Enter your street or house address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="details">ADDITIONAL DETAILS</label>
+                        <textarea id="details" name="details" rows="3" placeholder="Tell us anything else we should know..."></textarea>
+                    </div>
+
+                    <div class="form-bottom">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <circle cx="12" cy="12" r="11" fill="#D9F24E" stroke-width="2" stroke="#20201F"/>
+</svg>
+<p>Send updates automatically by WhatsApp and SMS.</p>
+                        <button type="submit" class="submit-button">SEND REPORT AND TRACK IT →</button>
+                    </div>
+                </div>
+
+            </form>
+
+            <aside class="report-sidebar">
+
+                <div class="report-summary">
+                    <span class="summary-label">YOUR REPORT</span>
+                    <h3>Aba Road</h3>
+                    <h4>Truck never arrived</h4>
+                    <div class="summary-divider"></div>
+                    <p><span data-next="Tuesday" data-fmt="long">Tuesday, 18 June</span></p>
+                    <strong class="summary-time">7:00–9:00 AM</strong>
+                    <div class="summary-divider"></div>
+                    <div class="summary-note">You can review everything before sending.</div>
+                </div>
+
+                <div class="sidebar-card tracking-card" id="how-it-works">
+                    <span class="tracking-label">WHAT HAPPENS NEXT?</span>
+                    <h3>We'll keep you<br>in the loop.</h3>
+
+                    <div class="tracking-list">
+                        <div class="tracking-item">
+                            <span class="tracking-number">01</span>
+                            <div>
+                                <strong>REPORT RECEIVED</strong>
+                                <p>We create a reference number.</p>
+                            </div>
+                        </div>
+
+                        <div class="tracking-item">
+                            <span class="tracking-number">02</span>
+                            <div>
+                                <strong>Route checked</strong>
+                                <p>Our team reviews the collection log.</p>
+                            </div>
+                        </div>
+
+                        <div class="tracking-item">
+                            <span class="tracking-number blue">03</span>
+                            <div>
+                                <strong>Update sent</strong>
+                                <p>You hear from us the same day.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-card help-card">
+                    <span class="help-label">NEED HELP RIGHT NOW?</span>
+                    <h3>Only the pickup support team can see your report details.</h3>
+                    <p>Photos are used only to investigate this collection.</p>
+                </div>
+
+                <a href="#report" class="back-link">Back to pickup details →</a>
+
+            </aside>
+        </div>
+    </section>
+
+</main>
+
+
+
+<script>
+(function(){var f=document.querySelector(".report-form-card"),h=document.querySelector(".report-summary h4"),a=document.getElementById("address"),p=PickupStore.get().property;
+if(p&&p.house&&!a.value)a.value=p.house;
+var st=document.createElement("p");st.setAttribute("role","status");st.style.cssText="font-size:14px;margin-top:10px;width:100%";f.querySelector(".form-bottom").after(st);
+f.querySelectorAll('input[name="issue"]').forEach(function(r){r.addEventListener("change",function(){h.textContent=r.value})});
+f.addEventListener("submit",function(e){e.preventDefault();var s=PickupStore.get(),l=s.reports||[];
+ l.push({issue:f.issue.value,address:a.value.trim(),details:f.details.value.trim(),at:new Date().toISOString(),status:"saved_locally"});
+ PickupStore.set({reports:l});location.href="report-sent.html"});})();
+</script>
+<div data-site-footer></div>
+<script src="js/layout.js"></script>
+</body>
+</html>
