@@ -8,30 +8,79 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/pages.css">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <script src="js/config.js"></script>
     <script src="js/store.js"></script>
 </head>
-<body>
+<body class="extra-booking-page">
 <div data-site-header></div>
-<main class="dash">
-<span class="tag">EXTRA PICKUP</span><h1>Book an extra pickup.</h1>
-<p class="sub">Your regular estate service stays included. Choose when you need one more collection.</p>
-<div class="split">
-<form class="card" id="f" novalidate>
-<div class="fld"><label for="date">PICKUP DATE</label><input id="date" type="date" required></div>
-<div class="fld"><label for="win">COLLECTION WINDOW</label><select id="win" required><option value="">Select a window</option><option>9:00–11:00 AM</option><option>2:00–4:00 PM</option></select></div>
-<div class="fld"><label for="notes">NOTES (OPTIONAL)</label><textarea id="notes" rows="3" maxlength="300" placeholder="Where should the crew collect from?"></textarea></div>
-<p class="err" id="e" role="status" aria-live="polite"></p>
-<button class="btn btn-lime" type="submit">Continue to payment <span>→</span></button>
-</form>
-<aside class="card c-yellow"><span class="tag" style="background:#171717;color:#fff">ADD-ON ORDER</span><h2>Extra pickup</h2>
-<div class="row"><span>Route</span><b id="sRoute">Aba Road</b></div>
-<div class="row"><span>Estate</span><b id="sEstate">Your estate</b></div>
-<div class="row"><span>Service</span><b>₦3,500</b></div>
-<div class="row"><span>Payment fee</span><b>Included</b></div>
-<a class="link" href="dashboard.html">← Back to dashboard</a></aside>
-</div></main>
+<main class="extra-booking">
+    <section class="extra-booking-intro" aria-labelledby="extraBookingTitle">
+        <p class="extra-booking-kicker">EXTRA PICKUP</p>
+        <h1 id="extraBookingTitle">Book an extra pickup.</h1>
+        <p>Your regular estate collection stays included. Choose when you need one more collection.</p>
+    </section>
+
+    <section class="extra-booking-layout" aria-label="Extra pickup booking">
+        <form class="extra-booking-card extra-booking-form" id="f" novalidate>
+            <div class="extra-booking-card-heading">
+                <h2>Pickup details</h2>
+                <p>Select a date and collection window for your additional pickup.</p>
+            </div>
+
+            <div class="extra-booking-field">
+                <label for="date">Pickup date</label>
+                <input id="date" type="date" required>
+                <small>Choose a date from tomorrow onwards.</small>
+            </div>
+
+            <div class="extra-booking-field">
+                <label for="win">Collection window</label>
+                <select id="win" required>
+                    <option value="">Select a window</option>
+                    <option>9:00–11:00 AM</option>
+                    <option>2:00–4:00 PM</option>
+                </select>
+            </div>
+
+            <div class="extra-booking-field">
+                <label for="notes">Collection instructions <span>(optional)</span></label>
+                <textarea id="notes" rows="3" maxlength="300" placeholder="Where should the crew collect from?"></textarea>
+            </div>
+
+            <p class="extra-booking-error" id="e" role="status" aria-live="polite"></p>
+            <button class="btn btn-lime extra-booking-submit" type="submit">
+                Continue to payment <span aria-hidden="true">→</span>
+            </button>
+        </form>
+
+        <aside class="extra-booking-card extra-booking-summary" aria-labelledby="extraBookingSummaryTitle">
+            <span class="extra-booking-order-tag">ADD-ON ORDER</span>
+            <h2 id="extraBookingSummaryTitle">Order summary</h2>
+            <p class="extra-booking-summary-note">One additional collection for your property.</p>
+
+            <div class="extra-booking-row">
+                <span>Route</span>
+                <b id="sRoute">Aba Road</b>
+            </div>
+            <div class="extra-booking-row">
+                <span>Estate</span>
+                <b id="sEstate">Your estate</b>
+            </div>
+            <div class="extra-booking-row extra-booking-row-total">
+                <span>Service</span>
+                <b>₦3,500</b>
+            </div>
+            <div class="extra-booking-row">
+                <span>Payment fee</span>
+                <b>Included</b>
+            </div>
+
+            <a class="extra-booking-back" href="dashboard.html">← Back to dashboard</a>
+        </aside>
+    </section>
+</main>
 <div data-site-footer></div>
 <script src="js/layout.js"></script>
 <script>var s=PickupStore.get(),r=PickupUI.R[s.route]||PickupUI.R.aba,d=document.getElementById("date"),e=document.getElementById("e");

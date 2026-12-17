@@ -1306,11 +1306,11 @@ a {
     }
 
     .schedule-card-top {
-        font-size: 10px;
+        font-size: 11px;
     }
 
     .schedule-location {
-        font-size: 8px;
+        font-size: 11px;
     }
 
     .schedule-street h3 {
@@ -1322,11 +1322,11 @@ a {
     }
 
     .schedule-day small {
-        font-size: 9px;
+        font-size: 11px;
     }
 
     .schedule-detail-title {
-        font-size: 8px;
+        font-size: 10px;
     }
 
     .schedule-time {
@@ -1334,8 +1334,8 @@ a {
     }
 
     .schedule-instructions {
-        max-width: 280px;
-        font-size: 10px;
+        max-width: 100%;
+        font-size: 12px;
     }
 
     .schedule-footer {
@@ -1344,7 +1344,7 @@ a {
     }
 
     .schedule-footer a {
-        font-size: 10px;
+        font-size: 12px;
     }
 
     .process-section {

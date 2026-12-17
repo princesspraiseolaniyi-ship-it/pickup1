@@ -436,7 +436,29 @@ body {
     }
 
     .notification-card {
-        height: 120px;
+        width: 100%;
+        height: auto;
+        min-height: 120px;
+        padding: 14px;
+    }
+
+    .notification-top {
+        gap: 8px;
+    }
+
+    .channel-dot {
+        width: 32px;
+        height: 32px;
+    }
+
+    .channel-status {
+        min-width: 0;
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+
+    .notification-card h2 {
+        font-size: 16px;
     }
 
     .reminder-layout {
