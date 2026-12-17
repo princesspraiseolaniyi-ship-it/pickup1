@@ -691,6 +691,15 @@ a {
 
 @media (max-width: 600px) {
 
+    main :is(.card, article, [class*="-card"]) {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    main :is(.card, article, [class*="-card"]) :is(h1, h2, h3, p, a, span) {
+        overflow-wrap: anywhere;
+    }
+
     .page {
         width: 100%;
         margin: 0;

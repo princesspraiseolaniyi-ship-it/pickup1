@@ -451,12 +451,12 @@ svg {
         max-width: 100% !important;
     }
 
-    main :is(.card, article, [class$="-card"]) {
+    main :is(.card, article, [class*="-card"]) {
         min-width: 0;
         max-width: 100%;
     }
 
-    main :is(.card, article, [class$="-card"]) :is(h1, h2, h3, p, a, span) {
+    main :is(.card, article, [class*="-card"]) :is(h1, h2, h3, p, a, span) {
         overflow-wrap: anywhere;
     }
 }

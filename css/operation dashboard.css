@@ -421,6 +421,15 @@ a:focus-visible {
 
 @media (max-width: 550px) {
 
+    main :is(.card, article, [class*="-card"]) {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    main :is(.card, article, [class*="-card"]) :is(h1, h2, h3, p, a, span) {
+        overflow-wrap: anywhere;
+    }
+
     .top-header {
         padding: 0 18px;
     }
