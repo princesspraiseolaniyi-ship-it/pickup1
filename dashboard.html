@@ -12,10 +12,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/pages.css">
 
     <!-- FAVICON -->
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -25,125 +26,134 @@
     <script src="js/store.js"></script>
 </head>
 
-<body>
+<body class="dash-page">
 
     <!-- HEADER -->
     <div data-site-header></div>
 
 
-    <!-- DASHBOARD CONTENT -->
     <main class="dash">
+        <section class="dash-welcome" aria-labelledby="dashWelcomeTitle">
+            <div class="dash-welcome-copy">
+                <span class="dash-eyebrow">YOUR PICKUP DASHBOARD</span>
+                <h1 id="dashWelcomeTitle">Hello, <span data-bind="firstName">there</span></h1>
+                <p class="dash-intro">Your collection schedule, reminders and support in one place.</p>
 
-        <span class="tag">YOUR DASHBOARD</span>
+                <div class="dash-address">
+                    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                        <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" />
+                    </svg>
+                    <div>
+                        <span class="dash-address-label">COLLECTION LOCATION</span>
+                        <p><span data-bind="house">Your property</span><span class="dash-address-divider" aria-hidden="true">·</span><span id="routeName">Aba Road</span></p>
+                    </div>
+                </div>
+            </div>
 
-        <h1>
-            Hello,
-            <span data-bind="firstName">there</span>.
-        </h1>
-
-        <!-- GUEST MESSAGE -->
-        <p class="card c-yellow" id="guest" hidden>
-            You are not signed in.
-            <a class="link" href="signin.html">Sign in</a>
-            or
-            <a class="link" href="activate.html">activate your estate</a>
-            to personalise this page.
-        </p>
-
-        <!-- PROPERTY DETAILS -->
-        <p class="sub">
-            <span data-bind="house">Your property</span>
-            ·
-            <span id="routeName">Aba Road</span>
-        </p>
-
-
-        <!-- DASHBOARD CARDS -->
-        <section class="grid">
-
-            <!-- CARD 1: NEXT PICKUP -->
-            <article class="card c-yellow">
-
-                <span class="tag">NEXT PICKUP</span>
-
-                <h2 id="nextDay">Tuesday</h2>
-
-                <p id="nextWin">7:00 AM – 9:00 AM</p>
-
-                <!-- BUTTON -->
-                <a class="btn btn-light" href="index.html">
-                    Route details
-                    <span>→</span>
-                </a>
-
-            </article>
-
-
-            <!-- CARD 2: REMINDERS -->
-            <article class="card c-green">
-
-                <span class="tag" style="background:var(--lime)">
-                    REMINDERS
-                </span>
-
-                <h2>Stay informed</h2>
-
-                <p>
-                    WhatsApp, SMS and push updates before and during pickup.
-                </p>
-
-                <!-- BUTTON -->
-                <a class="btn btn-lime" href="reminders.html">
-                    Manage reminders
-                    <span>→</span>
-                </a>
-
-            </article>
-
-
-            <!-- CARD 3: EXTRA PICKUP -->
-            <article class="card c-mint">
-
-                <span class="tag">EXTRA PICKUP</span>
-
-                <h2>Need another collection?</h2>
-
-                <p id="extraStatus">
-                    No extra pickup booked yet.
-                </p>
-
-                <!-- BUTTON -->
-                <a class="btn" id="extraLink" href="extra-booking.html">
-                    Book extra pickup
-                    <span>→</span>
-                </a>
-
-            </article>
-
-
-            <!-- CARD 4: REPORT A PROBLEM -->
-            <article class="card">
-
-                <span class="tag">PROBLEM?</span>
-
-                <h2>Something got missed?</h2>
-
-                <p>
-                    Tell us what happened and we will check the route.
-                </p>
-
-                <!-- BUTTON -->
-                <a class="report-btn" href="report.html">
-                    Report a missed pickup
-                    <span>→</span>
-                </a>
-
-            </article>
-
+            <div class="dash-welcome-visual">
+                <img src="assets/pickup%20boss.png" alt="PICKUP waste collection truck on a neighbourhood street" loading="lazy">
+            </div>
         </section>
 
-    </main>
+        <div class="dash-guest" id="guest" role="status" hidden>
+            <p>Sign in or activate your estate account to personalise your pickup details.</p>
+            <div class="dash-guest-actions">
+                <a href="signin.html">Sign in</a>
+                <a href="activate.html">Activate your estate</a>
+            </div>
+        </div>
 
+        <section class="dash-grid" aria-label="Your collection and services">
+            <article class="dash-card dash-pickup" aria-labelledby="dashPickupTitle">
+                <div class="dash-pickup-content">
+                    <span class="dash-eyebrow">NEXT PICKUP</span>
+                    <h2 id="dashPickupTitle">Your next collection</h2>
+                    <p class="dash-pickup-day" id="nextDay">Tuesday</p>
+
+                    <div class="dash-pickup-details">
+                        <p class="dash-pickup-time">
+                            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 2" />
+                            </svg>
+                            <span id="nextWin">7:00 AM – 9:00 AM</span>
+                        </p>
+                        <p class="dash-pickup-address">
+                            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                                <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" />
+                            </svg>
+                            <span data-bind="house">Your property</span>
+                        </p>
+                    </div>
+
+                    <a class="btn btn-light dash-action" id="routeLink" href="aba-road.html">
+                        View route details <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+                <div class="dash-pickup-mark" aria-hidden="true">
+                    <svg focusable="false" viewBox="0 0 48 48">
+                        <rect x="7" y="11" width="34" height="31" rx="4" />
+                        <path d="M15 6v10M33 6v10M7 20h34M16 27h5m6 0h5m-16 7h5m6 0h5" />
+                    </svg>
+                </div>
+            </article>
+
+            <article class="dash-card dash-reminders" aria-labelledby="dashRemindersTitle">
+                <div class="dash-card-icon" aria-hidden="true">
+                    <svg focusable="false" viewBox="0 0 24 24">
+                        <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" />
+                    </svg>
+                </div>
+                <div class="dash-card-copy">
+                    <span class="dash-eyebrow">REMINDERS</span>
+                    <h2 id="dashRemindersTitle">Stay informed</h2>
+                    <p>Review your collection-day reminder preferences. Message delivery is not connected in this demo.</p>
+                    <a class="btn btn-lime dash-action" href="reminders.html">
+                        Manage reminders <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </article>
+
+            <article class="dash-card dash-extra" aria-labelledby="dashExtraTitle">
+                <div class="dash-card-icon" aria-hidden="true">
+                    <svg focusable="false" viewBox="0 0 24 24">
+                        <path d="M12 5v14M5 12h14" />
+                    </svg>
+                </div>
+                <div class="dash-card-copy">
+                    <span class="dash-eyebrow">EXTRA PICKUP</span>
+                    <h2 id="dashExtraTitle">Need another collection?</h2>
+                    <p id="extraStatus">No extra pickup booked yet.</p>
+                    <a class="btn dash-action" id="extraLink" href="extra-booking.html">
+                        <span class="dash-link-label">Book extra pickup</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </article>
+
+            <article class="dash-card dash-support" aria-labelledby="dashSupportTitle">
+                <div class="dash-card-icon" aria-hidden="true">
+                    <svg focusable="false" viewBox="0 0 24 24">
+                        <path d="M12 3 2.8 20h18.4L12 3Z" />
+                        <path d="M12 9v5m0 3h.01" />
+                    </svg>
+                </div>
+                <div class="dash-card-copy">
+                    <span class="dash-eyebrow">MISSED PICKUP</span>
+                    <h2 id="dashSupportTitle">Something got missed?</h2>
+                    <p>Use the report form to record details of a collection that did not happen.</p>
+                    <a class="btn btn-light dash-action" href="report.html">
+                        Report a missed pickup <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </article>
+        </section>
+
+        <p class="dash-closing">
+            <span class="dash-closing-check" aria-hidden="true">✓</span>
+            Thank you for helping keep our neighbourhoods clean.
+        </p>
+    </main>
 
     <!-- FOOTER -->
     <div data-site-footer></div>
@@ -161,6 +171,8 @@
             var e = s.extra;
 
             document.getElementById('routeName').textContent = r[0];
+            document.getElementById('routeLink').href =
+                (!s.route || s.route === 'aba') ? 'aba-road.html' : 'locations.html';
 
             document.getElementById('nextDay').textContent =
                 U.fmt(U.next(r[1]), true);
@@ -189,8 +201,7 @@
                 var l = document.getElementById('extraLink');
 
                 l.href = 'extra-confirmed.html';
-
-                l.firstChild.textContent = 'View extra pickup ';
+                l.querySelector('.dash-link-label').textContent = 'View extra pickup';
 
             }
 

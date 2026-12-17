@@ -154,6 +154,7 @@
     $('[data-site-header]').forEach(function (el) {
 
         var st = el.dataset.variant === 'staff';
+        var auth = el.dataset.variant === 'auth';
 
         var h = document.createElement('div');
 
@@ -176,9 +177,11 @@
 
 
                     // MOBILE MENU BUTTON
-                    '<button class="sh-toggle" type="button" aria-expanded="false" aria-controls="shNav">' +
-                        'Menu' +
-                    '</button>' +
+                    (auth
+                        ? ''
+                        : '<button class="sh-toggle" type="button" aria-expanded="false" aria-controls="shNav">' +
+                            'Menu' +
+                        '</button>') +
 
 
                     // HEADER NAVIGATION
@@ -188,6 +191,11 @@
 
                             st
                                 ? STAFF
+
+                                : auth
+                                    ? [
+                                        ['index.html', 'Back to Home', 1]
+                                    ]
 
                                 : CUST.slice(0, -1).concat(
 

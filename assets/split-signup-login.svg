@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#121b35"/><stop offset="1" stop-color="#253c69"/></linearGradient>
+ <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7bd8c7"/><stop offset="1" stop-color="#b7e7d3"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#0c1530" flood-opacity=".16"/></filter>
+</defs>
+<rect width="1600" height="1000" fill="#eef2f7"/>
+<rect x="70" y="55" width="1460" height="890" rx="30" fill="white" filter="url(#shadow)"/>
+<path d="M100 55h610v890H100a30 30 0 0 1-30-30V85a30 30 0 0 1 30-30" fill="url(#bg)"/>
+<circle cx="570" cy="215" r="145" fill="#35517d" opacity=".45"/><circle cx="160" cy="740" r="210" fill="#35517d" opacity=".32"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <g transform="translate(125 120)"><rect width="42" height="42" rx="13" fill="#83dfcb"/><path d="M12 21h18M21 12v18" stroke="#14213d" stroke-width="3" stroke-linecap="round"/><text x="56" y="29" fill="white" font-size="24" font-weight="700">Northstar</text></g>
+ <text x="125" y="295" fill="#a9bad7" font-size="15" letter-spacing="3" font-weight="700">YOUR NEXT CHAPTER STARTS HERE</text>
+ <text x="125" y="365" fill="white" font-size="54" font-weight="700">Make room</text><text x="125" y="429" fill="white" font-size="54" font-weight="700">for what’s next.</text>
+ <text x="125" y="480" fill="#c6d2e5" font-size="20">A calmer way to plan, focus, and move</text><text x="125" y="510" fill="#c6d2e5" font-size="20">toward the things that matter to you.</text>
+ <g transform="translate(125 600)"><rect width="440" height="180" rx="20" fill="#ffffff" opacity=".09" stroke="#ffffff" stroke-opacity=".14"/><circle cx="42" cy="44" r="17" fill="#f4c979"/><text x="42" y="50" fill="#283855" text-anchor="middle" font-size="17" font-weight="700">M</text><circle cx="83" cy="44" r="17" fill="#f39d8c"/><text x="83" y="50" fill="#283855" text-anchor="middle" font-size="17" font-weight="700">J</text><circle cx="124" cy="44" r="17" fill="#a8a2f2"/><text x="124" y="50" fill="#283855" text-anchor="middle" font-size="17" font-weight="700">A</text><text x="25" y="105" fill="white" font-size="21" font-weight="600">A little progress adds up.</text><text x="25" y="137" fill="#c6d2e5" font-size="16">Join people building better days, one step at a time.</text></g>
+ <text x="125" y="875" fill="#a9bad7" font-size="14">© 2026 Northstar · Simple tools for a brighter day</text>
+ <text x="835" y="160" fill="#24324b" font-size="16">Already have an account?</text><text x="1015" y="160" fill="#3769da" font-size="16" font-weight="700">Log in</text>
+ <text x="835" y="255" fill="#17243b" font-size="38" font-weight="700">Create your account</text><text x="835" y="291" fill="#718096" font-size="17">Start with the basics. You can personalize later.</text>
+ <text x="835" y="354" fill="#29364d" font-size="15" font-weight="600">Full name</text><rect x="835" y="369" width="570" height="56" rx="10" fill="white" stroke="#dce3ec"/><text x="855" y="404" fill="#9aa6b7" font-size="16">Alex Morgan</text>
+ <text x="835" y="467" fill="#29364d" font-size="15" font-weight="600">Email address</text><rect x="835" y="482" width="570" height="56" rx="10" fill="white" stroke="#dce3ec"/><text x="855" y="517" fill="#9aa6b7" font-size="16">you@example.com</text>
+ <text x="835" y="580" fill="#29364d" font-size="15" font-weight="600">Password</text><rect x="835" y="595" width="570" height="56" rx="10" fill="white" stroke="#dce3ec"/><text x="855" y="630" fill="#9aa6b7" font-size="16">At least 8 characters</text><text x="1360" y="630" fill="#7b8798" font-size="15">Show</text>
+ <rect x="835" y="683" width="18" height="18" rx="4" fill="white" stroke="#c8d2df"/><text x="865" y="698" fill="#64748b" font-size="14">I agree to the</text><text x="964" y="698" fill="#3769da" font-size="14" font-weight="600">Terms</text><text x="1005" y="698" fill="#64748b" font-size="14">and</text><text x="1037" y="698" fill="#3769da" font-size="14" font-weight="600">Privacy Policy</text>
+ <rect x="835" y="731" width="570" height="58" rx="11" fill="#3769da"/><text x="1120" y="768" fill="white" text-anchor="middle" font-size="17" font-weight="700">Create account</text>
+ <path d="M835 832h230M1175 832h230" stroke="#e1e6ee"/><text x="1120" y="837" fill="#8b97a8" text-anchor="middle" font-size="14">OR CONTINUE WITH</text>
+ <rect x="835" y="859" width="274" height="54" rx="10" fill="white" stroke="#dce3ec"/><text x="972" y="893" fill="#354258" text-anchor="middle" font-size="15" font-weight="600">Continue with Google</text>
+ <rect x="1131" y="859" width="274" height="54" rx="10" fill="white" stroke="#dce3ec"/><text x="1268" y="893" fill="#354258" text-anchor="middle" font-size="15" font-weight="600">Continue with Apple</text>
+</g></svg>

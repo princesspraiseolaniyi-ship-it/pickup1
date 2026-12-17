@@ -1,0 +1,712 @@
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Mali', sans-serif;
+}
+
+body {
+    background: #fffdf7;
+    color: #171717;
+    font-size: 16px;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.topbar {
+    width: 100%;
+    min-height: 78px;
+    padding: 0 5%;
+
+    background: #d4ef45;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #080808;
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    display: inline-block;
+    transform: rotate(-10deg);
+}
+
+.manager-button {
+    background: #171717;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    font-size: 12px;
+    font-weight: 800;
+
+    transition: 0.25s ease;
+}
+
+.manager-button:hover {
+    background: #087747;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   PAGE CONTAINER
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 38px 30px 55px;
+}
+
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.page-heading {
+    margin-bottom: 55px;
+}
+
+.section-label {
+    display: inline-block;
+    background: #36ceca;
+    color: #171717;
+
+    padding: 9px 18px;
+    border-radius: 25px;
+
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.page-heading h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+    margin-bottom: 12px;
+}
+
+.page-heading p {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   PERFORMANCE STAT CARDS
+========================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 48px;
+}
+
+.stat-card {
+    min-height: 130px;
+    padding: 18px;
+
+    border: 1.5px solid #171717;
+    border-radius: 13px;
+    box-shadow: 5px 6px 0 #171717;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 8px 10px 0 #171717;
+}
+
+.stat-card span {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+.stat-card h2 {
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.lime-card {
+    background: #d4ef45;
+}
+
+.turquoise-card {
+    background: #36ceca;
+}
+
+.yellow-card {
+    background: #ffe77d;
+}
+
+
+/* =========================
+   MAIN PERFORMANCE GRID
+========================= */
+
+.performance-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 38px;
+    align-items: stretch;
+    margin-bottom: 45px;
+}
+
+
+/* =========================
+   RESIDENT ACTIVATION FUNNEL
+========================= */
+
+.funnel-card {
+    background: white;
+
+    border: 1.5px solid #171717;
+    border-radius: 13px;
+    box-shadow: 5px 6px 0 #171717;
+
+    padding: 22px 20px;
+    min-height: 410px;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: 0.25s ease;
+}
+
+.funnel-card:hover {
+    box-shadow: 8px 9px 0 #171717;
+}
+
+.funnel-card h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+
+/* FUNNEL ROWS */
+
+.funnel-row {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr auto;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.funnel-row strong {
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.percentage {
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* PROGRESS BARS */
+
+.progress-bar {
+    height: 15px;
+    width: 100%;
+
+    background: #dff7ef;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 25px;
+    transition: width 0.5s ease;
+}
+
+.lime-progress {
+    background: #d4ef45;
+}
+
+.turquoise-progress {
+    background: #36ceca;
+}
+
+.yellow-progress {
+    background: #ffe77d;
+}
+
+.green-progress {
+    background: #087747;
+}
+
+
+/* ISSUE INVITATION BUTTON */
+
+.issue-button {
+    width: 100%;
+    max-width: 280px;
+    min-height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 18px;
+    margin-top: auto;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #d4ef45;
+    color: #171717;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    transition: 0.25s ease;
+}
+
+.issue-button:hover {
+    background: #36ceca;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+
+/* =========================
+   JUNE PERFORMANCE CARD
+========================= */
+
+.performance-card {
+    background: #087747;
+    color: white;
+
+    border: 1.5px solid #171717;
+    border-radius: 13px;
+    box-shadow: 5px 6px 0 #171717;
+
+    padding: 22px;
+    min-height: 410px;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.performance-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 8px 9px 0 #171717;
+}
+
+.performance-label {
+    display: inline-block;
+    background: #d4ef45;
+    color: #171717;
+
+    padding: 9px 16px;
+    border-radius: 25px;
+
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 28px;
+}
+
+
+/* COMPLETION RATE */
+
+.completion-rate {
+    margin-bottom: 45px;
+}
+
+.completion-rate h2 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.completion-rate p {
+    font-size: 15px;
+    color: #e5f5ed;
+}
+
+
+/* PERFORMANCE STATISTICS */
+
+.performance-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 38px 25px;
+}
+
+.performance-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.performance-item span {
+    color: #e5f5ed;
+    font-size: 13px;
+}
+
+.performance-item strong {
+    font-size: 27px;
+    font-weight: 800;
+}
+
+
+/* =========================
+   INVOICE CARD
+========================= */
+
+.invoice-card {
+    background: #ffe77d;
+
+    border: 1.5px solid #171717;
+    border-radius: 13px;
+    box-shadow: 5px 6px 0 #171717;
+
+    padding: 22px;
+    min-height: 220px;
+
+    transition: 0.25s ease;
+}
+
+.invoice-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 8px 9px 0 #171717;
+}
+
+.invoice-label {
+    display: inline-block;
+    background: #087747;
+    color: white;
+
+    padding: 9px 16px;
+    border-radius: 25px;
+
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+
+/* INVOICE CONTENT */
+
+.invoice-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.invoice-information h2 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.invoice-information h3 {
+    font-size: 31px;
+    font-weight: 850;
+    margin-bottom: 10px;
+}
+
+.invoice-information p {
+    font-size: 14px;
+    color: #555;
+}
+
+
+/* INVOICE BUTTONS */
+
+.invoice-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.download-button,
+.contact-button {
+    min-height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    padding: 0 18px;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 800;
+    white-space: nowrap;
+
+    transition: 0.25s ease;
+}
+
+.download-button {
+    background: white;
+    color: #171717;
+}
+
+.contact-button {
+    background: #171717;
+    color: white;
+}
+
+.download-button:hover {
+    background: #36ceca;
+    transform: translateY(-3px);
+}
+
+.contact-button:hover {
+    background: #087747;
+    transform: translateY(-3px);
+}
+
+.arrow {
+    display: inline-block;
+    transition: transform 0.25s ease;
+}
+
+button:hover .arrow {
+    transform: translateX(5px);
+}
+
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+button:focus-visible {
+    outline: 3px solid #168cff;
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 950px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .performance-grid {
+        gap: 25px;
+    }
+
+    .funnel-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        margin-bottom: 23px;
+    }
+
+    .invoice-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .invoice-actions {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 650px) {
+
+    .topbar {
+        min-height: 65px;
+        padding: 0 18px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .container {
+        padding: 27px 16px 40px;
+    }
+
+    .page-heading {
+        margin-bottom: 30px;
+    }
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+
+    .page-heading p {
+        font-size: 14px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 17px;
+        margin-bottom: 35px;
+    }
+
+    .stat-card {
+        min-height: 115px;
+        padding: 14px;
+    }
+
+    .stat-card span {
+        font-size: 10px;
+    }
+
+    .stat-card h2 {
+        font-size: 22px;
+    }
+
+    .performance-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .funnel-card,
+    .performance-card {
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .funnel-card h2 {
+        font-size: 22px;
+    }
+
+    .funnel-row {
+        grid-template-columns: 1fr auto;
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+
+    .funnel-row strong {
+        font-size: 13px;
+    }
+
+    .funnel-row .progress-bar {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    .percentage {
+        font-size: 12px;
+    }
+
+    .issue-button {
+        margin-top: 8px;
+    }
+
+    .completion-rate h2 {
+        font-size: 38px;
+    }
+
+    .performance-stats {
+        gap: 28px 15px;
+    }
+
+    .performance-item strong {
+        font-size: 24px;
+    }
+
+    .invoice-card {
+        padding: 18px;
+    }
+
+    .invoice-information h2 {
+        font-size: 21px;
+    }
+
+    .invoice-information h3 {
+        font-size: 27px;
+    }
+
+    .invoice-actions {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .download-button,
+    .contact-button {
+        width: 100%;
+        font-size: 13px;
+    }
+}
+
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width: 380px) {
+
+    .page-heading h1 {
+        font-size: 26px;
+    }
+
+    .stats-grid {
+        gap: 12px;
+    }
+
+    .stat-card h2 {
+        font-size: 19px;
+    }
+
+    .performance-item strong {
+        font-size: 21px;
+    }
+}
+
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}

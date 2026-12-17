@@ -8,7 +8,7 @@ html {
 body {
     width: 100%;
     min-height: 100vh;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Mali', sans-serif;
     background: var(--white);
     color: var(--black);
     -webkit-font-smoothing: antialiased;
