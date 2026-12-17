@@ -347,8 +347,8 @@ body {
     width: 232px;
     min-height: 40px;
 
-    background: var(--lime);
-    color: #111;
+    background: var(--charcoal);
+    color: #fff;
 
     border: none;
     border-radius: 48px;
@@ -371,7 +371,7 @@ body {
 }
 
 .save-btn:hover {
-    background: #c3df35;
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -477,7 +477,8 @@ body {
     }
 
     .save-btn {
-        width: 288px;
+        width: 100%;
+        max-width: 288px;
         min-height: 51.2px;
         font-size: 14.4px;
     }

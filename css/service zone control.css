@@ -43,7 +43,7 @@ body {
 }
 
 .operations-button {
-    background: #171717;
+    background: #252525;
     color: white;
     border: none;
     border-radius: 20px;
@@ -55,7 +55,7 @@ body {
 }
 
 .operations-button:hover {
-    background: #087747;
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -294,8 +294,8 @@ button {
 
     border: none;
     border-radius: 25px;
-    background: white;
-    color: #171717;
+    background: #252525;
+    color: white;
 
     font-size: 13px;
     font-weight: 700;
@@ -307,7 +307,7 @@ button {
 }
 
 .edit-button:hover {
-    background: #171717;
+    background: #3a3a3a;
     color: white;
     transform: translateY(-3px);
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
@@ -420,7 +420,7 @@ button {
     justify-content: space-between;
     align-items: center;
 
-    background: #171717;
+    background: #252525;
     color: white;
     border: none;
     border-radius: 25px;
@@ -435,7 +435,7 @@ button {
 }
 
 .publish-button:hover {
-    background: #087747;
+    background: #3a3a3a;
     transform: translateY(-3px);
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
 }
@@ -501,8 +501,8 @@ button {
     justify-content: space-between;
     align-items: center;
 
-    background: white;
-    color: #171717;
+    background: #252525;
+    color: white;
     border: none;
     border-radius: 25px;
 
@@ -516,7 +516,7 @@ button {
 }
 
 .preview-button:hover {
-    background: #d4ef45;
+    background: #3a3a3a;
     transform: translateY(-3px);
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.12);
 }

@@ -7,10 +7,12 @@
     --lime: #d5f044;
     --lime-d: #c3df35;
     --yellow: #ffe77d;
+    --golden-yellow: #f2c14e;
     --teal: #36c9c2;
     --mint: #d9f7ef;
     --green: #087b4c;
     --black: #171717;
+    --charcoal: #252525;
     --white: #fffefa;
     --muted: #6b6b6b;
     --r: 16px;
@@ -105,7 +107,7 @@ svg {
 }
 
 .sh-nav a.sh-cta {
-    background: var(--black);
+    background: var(--charcoal);
     color: #fff;
     border-radius: 999px;
     padding: 9px 16px;
@@ -114,7 +116,7 @@ svg {
 
 .sh-toggle {
     display: none;
-    background: var(--black);
+    background: var(--charcoal);
     color: #fff;
     border: 0;
     border-radius: 999px;
@@ -183,7 +185,7 @@ svg {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    background: var(--black);
+    background: var(--charcoal);
     color: #fff;
     border: 0;
     border-radius: 999px;
@@ -200,18 +202,18 @@ svg {
 }
 
 .btn-lime {
-    background: var(--lime);
-    color: var(--black);
+    background: var(--charcoal);
+    color: #fff;
 }
 
 .btn-lime:hover {
-    background: var(--lime-d);
+    background: #3a3a3a;
 }
 
 .btn-light {
-    background: #fff;
-    color: var(--black);
-    border: 1.5px solid var(--black);
+    background: var(--charcoal);
+    color: #fff;
+    border: 1.5px solid var(--charcoal);
 }
 
 .btn[disabled] {
@@ -225,8 +227,8 @@ svg {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    background: var(--lime);
-    color: var(--black);
+    background: var(--charcoal);
+    color: #fff;
     border: 0;
     border-radius: 999px;
     padding: 12px 10px;
@@ -393,7 +395,10 @@ svg {
     }
 
     .sh-nav a {
-        padding: 12px 0;
+        display: flex;
+        min-height: 48px;
+        align-items: center;
+        padding: 12px 14px;
     }
 
     .sh-nav a.sh-cta {
@@ -444,6 +449,15 @@ svg {
 
     .unsupported-info {
         max-width: 100% !important;
+    }
+
+    main :is(.card, article, [class$="-card"]) {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    main :is(.card, article, [class$="-card"]) :is(h1, h2, h3, p, a, span) {
+        overflow-wrap: anywhere;
     }
 }
 

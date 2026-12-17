@@ -364,7 +364,8 @@ textarea {
     display: inline-block;
     width: fit-content;
     margin-top: 5px;
-    background: white;
+    background: var(--charcoal);
+    color: #fff;
     padding: 6px 10px;
     border-radius: 20px;
     font-size: 12px;
@@ -433,7 +434,7 @@ textarea {
 }
 
 .submit-button:hover {
-    background: var(--green);
+    background: #3a3a3a;
 }
 
 .report-sidebar {
@@ -708,6 +709,12 @@ textarea {
 
     .hero-content h1 {
         font-size: 33px;
+    }
+
+    @media (max-width: 480px) {
+        .issue-grid {
+            grid-template-columns: minmax(0, 1fr);
+        }
     }
 
     .issue-grid {

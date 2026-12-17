@@ -92,6 +92,42 @@ a {
     opacity: 0.65;
 }
 
+.site-menu-toggle {
+    display: none;
+    min-height: 44px;
+    align-items: center;
+    gap: 9px;
+    padding: 0 14px;
+    color: #fff;
+    background: #252525;
+    border: 0;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.site-menu-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.site-menu-icon span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+    transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.site-menu-toggle:focus-visible {
+    outline: 3px solid var(--brand-dark-green);
+    outline-offset: 3px;
+}
+
 /* 4. LANDING HERO */
 
 .landing-hero {
@@ -190,8 +226,8 @@ a {
     align-items: center;
     justify-content: center;
     gap: 14px;
-    background: var(--brand-lime);
-    color: var(--brand-dark-green);
+    background: #252525;
+    color: #fff;
     text-decoration: none;
     font-size: 12px;
     font-weight: 700;
@@ -199,7 +235,7 @@ a {
 }
 
 .landing-cta:hover {
-    background: #C4E52E;
+    background: #3a3a3a;
     transform: translateY(-3px);
 }
 
@@ -847,8 +883,8 @@ a {
     padding: 12px 18px;
     border: 1px solid #222;
     border-radius: 20px;
-    background: #D8F45B;
-    color: #202020;
+    background: #252525;
+    color: #fff;
     font: inherit;
     font-size: 12px;
     font-weight: 800;
@@ -1084,16 +1120,63 @@ a {
         width: 75px;
     }
 
+    .site-menu-toggle {
+        display: inline-flex;
+    }
+
+    .site-menu-toggle[aria-expanded="true"] .site-menu-icon span:first-child {
+        transform: translateY(6px) rotate(45deg);
+    }
+
+    .site-menu-toggle[aria-expanded="true"] .site-menu-icon span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .site-menu-toggle[aria-expanded="true"] .site-menu-icon span:last-child {
+        transform: translateY(-6px) rotate(-45deg);
+    }
+
     .site-navigation {
-        gap: 12px;
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 20;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 5% 14px;
+        background: var(--brand-yellow);
+        border-top: 1px solid rgba(18, 59, 42, 0.16);
+        border-bottom: 1px solid rgba(18, 59, 42, 0.22);
+        box-shadow: 0 12px 20px rgba(18, 59, 42, 0.12);
+    }
+
+    .site-navigation.is-open {
+        display: flex;
     }
 
     .site-navigation a {
-        font-size: 9px;
+        display: flex;
+        min-height: 48px;
+        align-items: center;
+        padding: 12px 14px;
+        font-size: 14px;
+        border-bottom: 1px solid rgba(18, 59, 42, 0.12);
     }
 
-    .site-navigation a:nth-child(2) {
-        display: none;
+    .site-navigation a:last-child {
+        justify-content: center;
+        margin-top: 8px;
+        color: #fff;
+        background: #252525;
+        border: 0;
+        border-radius: 999px;
+    }
+
+    .site-menu-toggle:hover {
+        background: #3a3a3a;
     }
 
     .landing-hero {
@@ -1208,6 +1291,7 @@ a {
     }
 
     .schedule-card {
+        min-width: 0;
         min-height: 0;
         padding: 17px 18px;
     }
@@ -1274,6 +1358,7 @@ a {
     }
 
     .process-steps-card {
+        min-width: 0;
         grid-template-columns: 1fr;
         gap: 20px;
         padding: 25px 20px;
@@ -1327,6 +1412,7 @@ a {
     }
 
     .report-form-card {
+        min-width: 0;
         max-width: 100%;
         padding: 25px 20px;
     }

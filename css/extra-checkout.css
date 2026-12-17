@@ -206,9 +206,10 @@ body {
     width: 100%;
     height: 40px;
 
-    background: white;
+    background: var(--charcoal);
+    color: #fff;
 
-    border: 1px solid #171717;
+    border: 1px solid var(--charcoal);
     border-radius: 9.6px;
 
     padding: 0 12.8px;
@@ -225,12 +226,12 @@ body {
 }
 
 .payment-tab:hover {
-    background: #effaf7;
+    background: #3a3a3a;
 }
 
 .payment-tab.active {
-    background: #d9f7ef;
-    border-color: #171717;
+    background: #3a3a3a;
+    border: 2px solid var(--yellow);
 }
 
 .payment-panel {
@@ -341,8 +342,8 @@ body {
 
     margin-top: 16px;
 
-    background: var(--lime);
-    color: #111;
+    background: var(--charcoal);
+    color: #fff;
 
     border: none;
     border-radius: 48px;
@@ -365,7 +366,7 @@ body {
 }
 
 .pay-btn:hover {
-    background: #c3df35;
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -443,8 +444,8 @@ body {
 .dashboard-btn {
     min-width: 224px;
 
-    background: white;
-    color: #111;
+    background: var(--charcoal);
+    color: #fff;
 
     border: none;
     border-radius: 48px;
@@ -467,7 +468,7 @@ body {
 }
 
 .dashboard-btn:hover {
-    background: var(--lime);
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -542,7 +543,8 @@ body {
     }
 
     .pay-btn {
-        width: 288px;
+        width: 100%;
+        max-width: 288px;
         min-height: 51.2px;
         font-size: 14.4px;
     }
@@ -562,7 +564,8 @@ body {
     }
 
     .dashboard-btn {
-        width: 288px;
+        width: 100%;
+        max-width: 288px;
         min-height: 51.2px;
         font-size: 12.8px;
     }

@@ -114,15 +114,17 @@ body {
 }
 
 .filter {
-    background: transparent;
+    background: var(--charcoal);
     border: none;
+    border-radius: 999px;
+    padding: 9px 14px;
 
     font-family: inherit;
 
     font-size: 12px;
     font-weight: 800;
 
-    color: #777;
+    color: #fff;
 
     cursor: pointer;
 
@@ -131,7 +133,8 @@ body {
 
 .filter:hover,
 .filter.active {
-    color: #111;
+    background: #3a3a3a;
+    color: #fff;
 }
 
 .location-grid {
@@ -257,8 +260,8 @@ body {
 
     margin-top: auto;
 
-    background: #fffefa;
-    color: #171717;
+    background: var(--charcoal);
+    color: #fff;
 
     border: none;
     border-radius: 48px;
@@ -281,7 +284,7 @@ body {
 }
 
 .location-btn:hover {
-    background: #171717;
+    background: #3a3a3a;
     color: white;
     transform: translateY(-2px);
 }
@@ -331,7 +334,7 @@ body {
 .request-btn {
     min-width: 232px;
 
-    background: #171717;
+    background: var(--charcoal);
     color: white;
 
     border: none;
@@ -355,7 +358,7 @@ body {
 }
 
 .request-btn:hover {
-    background: #333;
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 

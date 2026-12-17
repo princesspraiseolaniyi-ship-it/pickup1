@@ -9,7 +9,7 @@
 }
 
 .dash-page .sh-nav a.sh-cta {
-    background: var(--dash-brand);
+    background: var(--charcoal);
 }
 
 .dash-page :focus-visible {
@@ -17,8 +17,12 @@
 }
 
 .dash-page .site-header {
-    background: #fff;
-    border-bottom: 1px solid #e1e9e2;
+    background: var(--golden-yellow);
+    border-bottom: 1px solid #d7a928;
+}
+
+.dash-page .sh-nav {
+    background: var(--golden-yellow);
 }
 
 .dash {
@@ -231,7 +235,7 @@
 
 .dash-page .dash-card .btn:not(.btn-light):not(.btn-lime) {
     color: #fff;
-    background: var(--dash-brand);
+    background: var(--charcoal);
 }
 
 .dash-card-copy > .dash-action {
@@ -239,9 +243,9 @@
 }
 
 .dash-card .btn-light {
-    color: #174b34;
-    background: #fff;
-    border: 1px solid #bdd2c1;
+    color: #fff;
+    background: var(--charcoal);
+    border: 1px solid var(--charcoal);
 }
 
 .dash-pickup {
@@ -853,7 +857,7 @@
 }
 
 .auth-page {
-    --auth-brand: #b84e00;
+    --auth-brand: #65785e;
     --auth-ink: #1d2b24;
     --auth-muted: #68766d;
     display: flex;
@@ -865,8 +869,8 @@
 }
 
 .auth-page .site-header {
-    background: var(--yellow);
-    border-bottom: 1px solid #e8d36e;
+    background: var(--golden-yellow);
+    border-bottom: 1px solid #d7a928;
 }
 
 .auth-page .sh-in {
@@ -899,12 +903,12 @@
 .auth-page .sh-nav a.sh-cta {
     margin: 0;
     color: #fff;
-    background: var(--auth-brand);
+    background: var(--charcoal);
     text-align: center;
 }
 
 .auth-page .sh-nav a.sh-cta:hover {
-    background: #8f3c00;
+    background: #3a3a3a;
 }
 
 .auth-page :focus-visible {
@@ -936,9 +940,9 @@
     overflow: hidden;
     padding: clamp(30px, 4vw, 58px);
     color: #fff;
-    background-color: #b84e00;
+    background-color: #65785e;
     background-image:
-        linear-gradient(145deg, rgb(184 78 0 / 96%), rgb(184 78 0 / 96%)),
+        linear-gradient(145deg, rgb(101 120 94 / 99%), rgb(101 120 94 / 99%)),
         url("../assets/split-signup-login.svg");
     background-position: center, left center;
     background-size: cover;
@@ -1053,8 +1057,8 @@
 }
 
 .auth-switch a[aria-current="page"] {
-    color: var(--auth-brand);
-    background: #fff;
+    color: #fff;
+    background: var(--charcoal);
     box-shadow: 0 1px 5px rgb(24 52 35 / 10%);
 }
 
@@ -1114,7 +1118,7 @@
 .auth-form input:focus {
     border-color: var(--auth-brand);
     outline: none;
-    box-shadow: 0 0 0 3px rgb(0 107 54 / 12%);
+    box-shadow: 0 0 0 3px rgb(101 120 94 / 16%);
 }
 
 .auth-estate-note {
@@ -1157,7 +1161,7 @@
     margin-top: 8px;
     padding: 0 17px;
     color: #fff;
-    background: var(--auth-brand);
+    background: var(--charcoal);
     border: 0;
     border-radius: 10px;
     font: inherit;
@@ -1168,7 +1172,7 @@
 }
 
 .auth-submit:hover {
-    background: #00572c;
+    background: #3a3a3a;
     transform: translateY(-1px);
 }
 

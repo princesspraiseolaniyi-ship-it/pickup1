@@ -40,7 +40,7 @@ body {
 }
 
 .operations-button {
-    background: #171717;
+    background: #252525;
     color: white;
     border: none;
     border-radius: 20px;
@@ -52,7 +52,7 @@ body {
 }
 
 .operations-button:hover {
-    background: #087747;
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 

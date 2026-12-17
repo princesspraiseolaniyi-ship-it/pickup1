@@ -150,7 +150,7 @@ body {
 
     gap: 16px;
 
-    background: #151515;
+    background: var(--charcoal);
     color: white;
 
     border: none;
@@ -166,7 +166,7 @@ body {
 }
 
 .find-btn:hover {
-    background: #333;
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -334,8 +334,8 @@ body {
 
     gap: 12.8px;
 
-    background: var(--lime);
-    color: #111;
+    background: var(--charcoal);
+    color: #fff;
 
     border: none;
     border-radius: 48px;
@@ -350,7 +350,7 @@ body {
 }
 
 .confirm-btn:hover {
-    background: #c3df35;
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -508,7 +508,8 @@ body {
     }
 
     .find-btn {
-        width: 248px;
+        width: 100%;
+        max-width: 248px;
         height: 51.2px;
         font-size: 12.8px;
     }
@@ -544,7 +545,8 @@ body {
     }
 
     .confirm-btn {
-        width: 304px;
+        width: 100%;
+        max-width: 304px;
         min-height: 54.4px;
         font-size: 12.8px;
     }

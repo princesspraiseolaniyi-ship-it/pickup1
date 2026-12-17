@@ -137,8 +137,8 @@ body {
 
     flex-shrink: 0;
 
-    background: white;
-    color: #111;
+    background: var(--charcoal);
+    color: #fff;
 
     border-radius: 48px;
 
@@ -151,7 +151,7 @@ body {
 }
 
 .dashboard-btn:hover {
-    background: var(--lime);
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -245,8 +245,8 @@ body {
 
     gap: 16px;
 
-    background: white;
-    color: #111;
+    background: var(--charcoal);
+    color: #fff;
 
     border-radius: 48px;
 
@@ -259,7 +259,7 @@ body {
 }
 
 .details-btn:hover {
-    background: var(--lime);
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -336,7 +336,7 @@ body {
 
     gap: 16px;
 
-    background: #151515;
+    background: var(--charcoal);
     color: white;
 
     border-radius: 48px;
@@ -350,7 +350,7 @@ body {
 }
 
 .preferences-btn:hover {
-    background: var(--green);
+    background: #3a3a3a;
     transform: translateY(-2px);
 }
 
@@ -422,7 +422,8 @@ body {
     }
 
     .dashboard-btn {
-        width: 280px;
+        width: 100%;
+        max-width: 280px;
         min-height: 51.2px;
     }
 
@@ -465,7 +466,8 @@ body {
 
     .details-btn,
     .preferences-btn {
-        width: 264px;
+        width: 100%;
+        max-width: 264px;
         min-height: 51.2px;
         font-size: 12.8px;
     }

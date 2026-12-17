@@ -41,7 +41,22 @@
 </svg>
         </a>
 
-        <nav class="site-navigation" aria-label="Main navigation">
+        <button
+            class="site-menu-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="siteNavigation"
+        >
+            <span class="site-menu-icon" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+            <span>Menu</span>
+        </button>
+
+        <nav class="site-navigation" id="siteNavigation" aria-label="Main navigation">
             <a href="#pickup-days">Pickup days</a>
             <a href="#how-it-works">How it works</a>
             <a href="signin.html">Get started <span aria-hidden="true">→</span></a>
@@ -505,5 +520,62 @@
 
     </footer>
 
+    <script>
+        (function () {
+            var toggle = document.querySelector('.site-menu-toggle');
+            var navigation = document.getElementById('siteNavigation');
+
+            if (!toggle || !navigation) {
+                return;
+            }
+
+            function closeMenu() {
+                navigation.classList.remove('is-open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.setAttribute('aria-label', 'Open navigation');
+            }
+
+            toggle.addEventListener('click', function () {
+                var isOpen = navigation.classList.toggle('is-open');
+                toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+            });
+
+            navigation.addEventListener('click', function (event) {
+                var target = event.target;
+
+                while (target && target !== navigation) {
+                    if (target.tagName === 'A') {
+                        closeMenu();
+                        return;
+                    }
+                    target = target.parentNode;
+                }
+            });
+
+            document.addEventListener('click', function (event) {
+                if (
+                    navigation.classList.contains('is-open') &&
+                    !navigation.contains(event.target) &&
+                    !toggle.contains(event.target)
+                ) {
+                    closeMenu();
+                }
+            });
+
+            document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape' && navigation.classList.contains('is-open')) {
+                    closeMenu();
+                    toggle.focus();
+                }
+            });
+
+            window.addEventListener('resize', function () {
+                if (window.innerWidth > 650) {
+                    closeMenu();
+                }
+            });
+        })();
+    </script>
 </body>
 </html>

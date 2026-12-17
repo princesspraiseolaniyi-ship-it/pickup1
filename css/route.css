@@ -539,8 +539,8 @@ a {
 }
 
 .choose-street {
-    background: #fffefa;
-    color: #252525;
+    background: #252525;
+    color: #fff;
     padding: 18px 25px;
     border-radius: 40px;
     font-size: 12px;
@@ -687,5 +687,17 @@ a {
 
     .steps-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .steps-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .step-card {
+        min-height: 0;
+        padding: 18px;
     }
 }

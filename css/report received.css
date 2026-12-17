@@ -157,8 +157,8 @@ a {
 
 .small-button {
     display: inline-block;
-    background: white;
-    color: #202020;
+    background: #252525;
+    color: #fff;
     padding: 13px 20px;
     border-radius: 30px;
     font-size: 15px;
@@ -167,7 +167,7 @@ a {
 }
 
 .small-button:hover {
-    background: #d5ed45;
+    background: #3a3a3a;
     transform: translateY(-3px);
 }
 
@@ -515,7 +515,7 @@ a {
 /* DASHBOARD BUTTON */
 
 .dashboard-button {
-    background: #202020;
+    background: #252525;
     color: white;
     padding: 14px 20px;
     border-radius: 30px;
@@ -526,7 +526,7 @@ a {
 }
 
 .dashboard-button:hover {
-    background: #087333;
+    background: #3a3a3a;
     transform: translateY(-3px);
 }
 
